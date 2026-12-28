@@ -1,0 +1,1114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Terra Marura | Hotel, Bar &amp; Grill — Eldoret</title>
+<meta name="description" content="Terra Marura — comfortable stays, legendary nyama choma, live music, family fun days, events and car wash on Iten Road, Eldoret. 7 km from the city centre.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+/* ============ RESET & TOKENS ============ */
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+:root{
+  --bg:#0f0d0b;
+  --bg-2:#171411;
+  --card:#1b1714;
+  --line:rgba(255,255,255,.08);
+  --cream:#f4ece1;
+  --muted:#b3a696;
+  --gold:#d9a34a;
+  --gold-soft:#e8c07a;
+  --terra:#c05a2e;
+  --radius:18px;
+  --shadow:0 18px 50px rgba(0,0,0,.45);
+  --max:1200px;
+}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{
+  font-family:'Inter',system-ui,-apple-system,sans-serif;
+  background:var(--bg);color:var(--cream);
+  line-height:1.65;overflow-x:hidden;
+  -webkit-font-smoothing:antialiased;
+}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+ul{list-style:none}
+h1,h2,h3,h4,.serif{font-family:'Playfair Display',Georgia,serif;font-weight:600;line-height:1.18}
+.container{width:100%;max-width:var(--max);margin-inline:auto;padding-inline:22px}
+
+/* ============ BUTTONS ============ */
+.btn{
+  display:inline-flex;align-items:center;gap:.55rem;
+  padding:.85rem 1.6rem;border-radius:999px;
+  font-size:.9rem;font-weight:600;letter-spacing:.02em;
+  border:1px solid transparent;cursor:pointer;
+  transition:transform .25s ease,background .25s ease,color .25s ease,border-color .25s ease;
+  white-space:nowrap;
+}
+.btn:hover{transform:translateY(-2px)}
+.btn-gold{background:var(--gold);color:#1a1206}
+.btn-gold:hover{background:var(--gold-soft)}
+.btn-ghost{border-color:rgba(255,255,255,.28);color:var(--cream);background:rgba(255,255,255,.04)}
+.btn-ghost:hover{border-color:var(--gold);color:var(--gold)}
+.btn-dark{background:#1a1512;color:var(--cream);border-color:var(--line)}
+.btn-dark:hover{border-color:var(--gold);color:var(--gold)}
+
+/* ============ NAV ============ */
+.nav{
+  position:fixed;inset:0 0 auto 0;z-index:100;
+  transition:background .35s ease,box-shadow .35s ease,padding .35s ease;
+  padding:.5rem 0;
+}
+.nav.scrolled{
+  background:rgba(13,11,9,.92);
+  backdrop-filter:blur(14px);
+  box-shadow:0 1px 0 var(--line);
+}
+.nav-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding-block:.7rem}
+.brand{display:flex;align-items:center;gap:.7rem;font-family:'Playfair Display',serif;font-size:1.18rem;letter-spacing:.02em}
+.brand-mark{
+  width:38px;height:38px;border-radius:50%;flex:0 0 38px;
+  background:radial-gradient(circle at 32% 28%,#f2c97a,#c05a2e 68%,#7a3418);
+  display:grid;place-items:center;box-shadow:0 0 0 1px rgba(255,255,255,.14) inset;
+}
+.brand-mark svg{width:20px;height:20px}
+.brand small{display:block;font-family:'Inter',sans-serif;font-size:.58rem;letter-spacing:.22em;color:var(--muted);text-transform:uppercase;line-height:1}
+.nav-links{display:flex;align-items:center;gap:.35rem}
+.nav-links a{
+  font-size:.83rem;font-weight:500;letter-spacing:.04em;color:#e6dcd0;
+  padding:.55rem .85rem;border-radius:999px;transition:color .2s,background .2s;
+}
+.nav-links a:hover{color:var(--gold);background:rgba(217,163,74,.1)}
+.nav-cta{display:inline-flex}
+.burger{display:none;background:none;border:0;cursor:pointer;padding:.4rem}
+.burger span{display:block;width:24px;height:2px;background:var(--cream);margin:5px 0;transition:.3s;border-radius:2px}
+.burger.open span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.burger.open span:nth-child(2){opacity:0}
+.burger.open span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+
+/* ============ HERO ============ */
+.hero{
+  position:relative;min-height:100svh;display:flex;align-items:center;
+  padding:8rem 0 5rem;overflow:hidden;
+}
+.hero-bg{position:absolute;inset:0;z-index:-2}
+.hero-bg img{width:100%;height:100%;object-fit:cover;transform:scale(1.05);animation:slowzoom 24s ease-in-out infinite alternate}
+@keyframes slowzoom{to{transform:scale(1.15)}}
+.hero::after{
+  content:"";position:absolute;inset:0;z-index:-1;
+  background:
+    linear-gradient(100deg,rgba(9,8,7,.94) 8%,rgba(9,8,7,.72) 45%,rgba(9,8,7,.35) 100%),
+    linear-gradient(to top,rgba(9,8,7,.95),transparent 55%);
+}
+.hero-content{max-width:720px}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.6rem;
+  font-size:.7rem;letter-spacing:.24em;text-transform:uppercase;
+  color:var(--gold);font-weight:600;margin-bottom:1.3rem;
+}
+.eyebrow::before{content:"";width:34px;height:1px;background:var(--gold);opacity:.7}
+.hero h1{font-size:clamp(2.6rem,7vw,4.6rem);letter-spacing:-.02em;margin-bottom:1.1rem}
+.hero h1 em{font-style:italic;color:var(--gold-soft)}
+.hero p{font-size:clamp(1rem,1.6vw,1.15rem);color:#d8cec2;max-width:56ch;margin-bottom:2rem;font-weight:300}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-bottom:2.6rem}
+.hero-meta{display:flex;flex-wrap:wrap;gap:2.2rem;padding-top:1.6rem;border-top:1px solid var(--line)}
+.hero-meta div span{display:block;font-family:'Playfair Display',serif;font-size:1.5rem;color:var(--gold)}
+.hero-meta div small{font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+
+/* ============ MARQUEE ============ */
+.marquee{
+  border-block:1px solid var(--line);background:var(--bg-2);
+  padding:.95rem 0;overflow:hidden;white-space:nowrap;
+}
+.marquee-track{display:inline-flex;gap:3rem;animation:scroll 34s linear infinite;padding-right:3rem}
+.marquee-track span{
+  font-size:.78rem;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);
+  display:inline-flex;align-items:center;gap:1rem;
+}
+.marquee-track span::after{content:"";width:5px;height:5px;border-radius:50%;background:var(--gold);opacity:.8}
+@keyframes scroll{to{transform:translateX(-50%)}}
+
+/* ============ SECTIONS ============ */
+section{padding:6rem 0;position:relative}
+.section-head{max-width:660px;margin-bottom:3.2rem}
+.section-head h2{font-size:clamp(2rem,4.2vw,2.9rem);letter-spacing:-.015em;margin-bottom:.9rem}
+.section-head p{color:var(--muted);font-weight:300;font-size:1.02rem}
+.alt{background:var(--bg-2)}
+
+/* ============ ABOUT ============ */
+.about-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:3.5rem;align-items:center}
+.about-copy p{color:var(--muted);font-weight:300;margin-bottom:1.1rem}
+.about-copy p strong{color:var(--cream);font-weight:500}
+.about-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:2rem}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:1.2rem 1rem;text-align:center}
+.stat b{display:block;font-family:'Playfair Display',serif;font-size:1.9rem;color:var(--gold)}
+.stat small{font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.about-media{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:auto auto;gap:1rem}
+.media{background:linear-gradient(135deg,#2a221b,#3d2e20);border-radius:var(--radius);overflow:hidden}
+.media img{width:100%;height:100%;object-fit:cover;transition:transform .8s cubic-bezier(.2,.7,.2,1)}
+.media:hover img{transform:scale(1.06)}
+.about-media .tall{grid-row:span 2;min-height:340px}
+.about-media .short{min-height:160px}
+
+/* ============ CARDS ============ */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.6rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;transition:transform .35s ease,border-color .35s ease,box-shadow .35s ease;
+  position:relative;
+}
+.card:hover{transform:translateY(-6px);border-color:rgba(217,163,74,.38);box-shadow:var(--shadow)}
+.card .media{border-radius:0;aspect-ratio:16/11}
+.card-body{padding:1.4rem}
+.card-body h3{font-size:1.22rem;margin-bottom:.5rem}
+.card-body p{color:var(--muted);font-size:.92rem;font-weight:300;margin-bottom:1rem}
+.card-tag{
+  position:absolute;top:1rem;left:1rem;background:rgba(9,8,7,.78);
+  border:1px solid rgba(217,163,74,.45);color:var(--gold-soft);
+  font-size:.66rem;letter-spacing:.16em;text-transform:uppercase;
+  padding:.35rem .8rem;border-radius:999px;backdrop-filter:blur(6px);
+}
+
+/* ============ SERVICES ============ */
+.services-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem}
+.svc{
+  background:var(--card);border:1px solid var(--line);border-radius:16px;
+  overflow:hidden;transition:transform .3s,border-color .3s,box-shadow .3s;
+}
+.svc:hover{transform:translateY(-5px);border-color:rgba(217,163,74,.4);box-shadow:var(--shadow)}
+.svc .media{aspect-ratio:4/3}
+.svc-body{padding:1.1rem 1.15rem 1.35rem}
+.svc-body h3{font-size:1rem;margin-bottom:.45rem;font-family:'Inter',sans-serif;font-weight:600;letter-spacing:.005em}
+.svc-body p{font-size:.82rem;color:var(--muted);font-weight:300;line-height:1.55}
+.badge{
+  display:inline-block;margin-top:.7rem;font-size:.62rem;letter-spacing:.14em;
+  text-transform:uppercase;color:var(--terra);background:rgba(192,90,46,.14);
+  border:1px solid rgba(192,90,46,.35);padding:.25rem .65rem;border-radius:999px;
+}
+.badge.gold{color:var(--gold-soft);background:rgba(217,163,74,.12);border-color:rgba(217,163,74,.35)}
+
+/* ============ CAR WASH ============ */
+.wash-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;margin-top:1rem}
+.wash-item{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.wash-item .media{aspect-ratio:16/10}
+.wash-item div:last-child{padding:.95rem 1.1rem 1.15rem}
+.wash-item h4{font-size:.92rem;font-family:'Inter',sans-serif;font-weight:600;margin-bottom:.3rem}
+.wash-item p{font-size:.78rem;color:var(--muted);font-weight:300}
+
+/* ============ GALLERY ============ */
+.gallery{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:180px;gap:.9rem}
+.g-item{position:relative;border-radius:14px;overflow:hidden;cursor:pointer;background:linear-gradient(135deg,#2a221b,#3d2e20)}
+.g-item img{width:100%;height:100%;object-fit:cover;transition:transform .8s cubic-bezier(.2,.7,.2,1)}
+.g-item::after{
+  content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(9,8,7,.75),transparent 60%);
+  opacity:0;transition:opacity .35s;
+}
+.g-item:hover img{transform:scale(1.1)}
+.g-item:hover::after{opacity:1}
+.g-item span{
+  position:absolute;left:1rem;bottom:.85rem;z-index:2;font-size:.72rem;letter-spacing:.14em;
+  text-transform:uppercase;color:#fff;opacity:0;transform:translateY(8px);
+  transition:.35s;
+}
+.g-item:hover span{opacity:1;transform:none}
+.g-item.wide{grid-column:span 2}
+.g-item.tall{grid-row:span 2}
+
+/* ============ PACKAGES ============ */
+.pack-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem}
+.pack{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:2rem 1.8rem;display:flex;flex-direction:column;transition:transform .3s,border-color .3s;
+}
+.pack:hover{transform:translateY(-6px);border-color:rgba(217,163,74,.4)}
+.pack.featured{background:linear-gradient(160deg,#2a1f14,#1b1714);border-color:rgba(217,163,74,.45)}
+.pack h3{font-size:1.3rem;margin-bottom:.4rem}
+.pack .tag{font-size:.68rem;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);margin-bottom:1rem}
+.pack p{color:var(--muted);font-size:.9rem;font-weight:300;margin-bottom:1.4rem}
+.pack ul{margin-bottom:1.8rem;display:grid;gap:.6rem}
+.pack li{font-size:.87rem;color:#d8cec2;display:flex;gap:.6rem;align-items:flex-start}
+.pack li::before{content:"✦";color:var(--gold);font-size:.7rem;margin-top:.28rem}
+.pack .btn{margin-top:auto;align-self:flex-start}
+
+/* ============ REVIEWS ============ */
+.rev-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem}
+.rev{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.8rem}
+.rev .stars{color:var(--gold);letter-spacing:.2em;font-size:.85rem;margin-bottom:1rem}
+.rev p{font-size:.94rem;font-weight:300;color:#ddd3c7;margin-bottom:1.3rem}
+.rev footer{display:flex;align-items:center;gap:.8rem}
+.avatar{
+  width:40px;height:40px;border-radius:50%;flex:0 0 40px;
+  background:radial-gradient(circle at 30% 30%,#e8c07a,#c05a2e);
+  display:grid;place-items:center;font-weight:600;color:#1a1206;font-size:.85rem;
+}
+.rev footer b{display:block;font-size:.86rem;font-weight:600}
+.rev footer small{color:var(--muted);font-size:.74rem}
+
+/* ============ CONTACT ============ */
+.contact-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:3rem}
+.contact-info{display:grid;gap:1.4rem;align-content:start}
+.info-row{display:flex;gap:1rem;align-items:flex-start}
+.info-ico{
+  width:44px;height:44px;flex:0 0 44px;border-radius:12px;display:grid;place-items:center;
+  background:rgba(217,163,74,.12);border:1px solid rgba(217,163,74,.3);color:var(--gold);
+}
+.info-row b{display:block;font-size:.74rem;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);margin-bottom:.2rem}
+.info-row span{font-size:.98rem;color:var(--cream)}
+form{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:2rem}
+.field{margin-bottom:1.1rem}
+.field label{display:block;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:.5rem}
+.field input,.field select,.field textarea{
+  width:100%;background:#100e0c;border:1px solid var(--line);border-radius:10px;
+  padding:.85rem 1rem;color:var(--cream);font-family:inherit;font-size:.92rem;
+  transition:border-color .25s,box-shadow .25s;
+}
+.field input:focus,.field select:focus,.field textarea:focus{
+  outline:none;border-color:var(--gold);box-shadow:0 0 0 3px rgba(217,163,74,.14);
+}
+.field textarea{resize:vertical;min-height:110px}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+.form-note{font-size:.76rem;color:var(--muted);margin-top:.9rem}
+.form-success{
+  display:none;margin-top:1rem;padding:.9rem 1.1rem;border-radius:10px;
+  background:rgba(47,74,60,.35);border:1px solid rgba(120,190,150,.35);
+  color:#bfe6cf;font-size:.86rem;
+}
+.form-success.show{display:block}
+
+/* ============ FOOTER ============ */
+footer.site{background:#0b0908;border-top:1px solid var(--line);padding:4rem 0 2rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2.5rem;margin-bottom:3rem}
+.foot-grid h4{font-size:.76rem;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);margin-bottom:1.1rem;font-family:'Inter',sans-serif;font-weight:600}
+.foot-grid p,.foot-grid a{color:var(--muted);font-size:.88rem;font-weight:300}
+.foot-grid li{margin-bottom:.6rem}
+.foot-grid a:hover{color:var(--gold)}
+.foot-bottom{
+  border-top:1px solid var(--line);padding-top:1.6rem;
+  display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem;
+  font-size:.78rem;color:#8d8377;
+}
+
+/* ============ LIGHTBOX ============ */
+.lightbox{
+  position:fixed;inset:0;z-index:200;background:rgba(6,5,4,.94);
+  display:grid;place-items:center;padding:2rem;opacity:0;pointer-events:none;transition:opacity .3s;
+}
+.lightbox.open{opacity:1;pointer-events:auto}
+.lightbox img{max-width:92vw;max-height:88vh;border-radius:12px;box-shadow:var(--shadow)}
+.lb-close{
+  position:absolute;top:1.5rem;right:1.8rem;background:none;border:0;color:#fff;
+  font-size:2.2rem;line-height:1;cursor:pointer;opacity:.7;transition:opacity .2s;
+}
+.lb-close:hover{opacity:1}
+
+/* ============ REVEAL ============ */
+.reveal{opacity:0;transform:translateY(28px);transition:opacity .8s cubic-bezier(.2,.7,.2,1),transform .8s cubic-bezier(.2,.7,.2,1)}
+.reveal.in{opacity:1;transform:none}
+
+/* ============ RESPONSIVE ============ */
+@media(max-width:1024px){
+  .services-grid,.wash-grid{grid-template-columns:repeat(2,1fr)}
+  .gallery{grid-template-columns:repeat(3,1fr)}
+  .about-grid,.contact-grid{grid-template-columns:1fr;gap:2.5rem}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media(max-width:860px){
+  .nav-links{
+    position:fixed;top:0;right:0;height:100vh;width:min(78vw,320px);
+    background:rgba(11,9,8,.98);backdrop-filter:blur(18px);
+    flex-direction:column;justify-content:center;gap:.6rem;
+    transform:translateX(100%);transition:transform .4s cubic-bezier(.2,.7,.2,1);
+    border-left:1px solid var(--line);padding:2rem;
+  }
+  .nav-links.open{transform:none}
+  .nav-links a{font-size:1rem;padding:.8rem 1rem;width:100%}
+  .burger{display:block;z-index:110}
+  .nav-cta{display:none}
+  .grid-3,.pack-grid,.rev-grid{grid-template-columns:1fr}
+  .gallery{grid-template-columns:repeat(2,1fr);grid-auto-rows:150px}
+  .about-stats{grid-template-columns:repeat(3,1fr)}
+}
+@media(max-width:560px){
+  section{padding:4rem 0}
+  .services-grid,.wash-grid{grid-template-columns:1fr}
+  .form-row{grid-template-columns:1fr}
+  .hero-meta{gap:1.4rem}
+  .g-item.wide{grid-column:span 2}
+  .foot-grid{grid-template-columns:1fr}
+  form{padding:1.4rem}
+}
+</style>
+</head>
+<body id="top">
+
+<!-- ================= NAV ================= -->
+<header class="nav" id="nav">
+  <div class="container nav-inner">
+    <a href="#top" class="brand">
+      <span class="brand-mark">
+        <svg viewBox="0 0 24 24" fill="none" stroke="#1a1206" stroke-width="2" stroke-linecap="round">
+          <circle cx="12" cy="12" r="4"/>
+          <path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M19.1 4.9l-1.4 1.4M6.3 17.7l-1.4 1.4"/>
+        </svg>
+      </span>
+      <span>Terra Marura<small>Hotel · Bar · Grill</small></span>
+    </a>
+
+    <nav class="nav-links" id="navLinks">
+      <a href="#about">About</a>
+      <a href="#dining">Dining</a>
+      <a href="#services">Services</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#packages">Packages</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <a href="#contact" class="btn btn-gold nav-cta">Book a Table</a>
+    <button class="burger" id="burger" aria-label="Open menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<!-- ================= HERO ================= -->
+<section class="hero">
+  <div class="hero-bg">
+    <img data-img="hero" alt="Terra Marura evening ambience">
+  </div>
+  <div class="container">
+    <div class="hero-content">
+      <span class="eyebrow">Iten Road · Eldoret</span>
+      <h1>Your escape on <em>Iten Road</em>.</h1>
+      <p>Comfortable stays, legendary nyama choma, live music under the stars, and sunsets that stay with you. Just 7 km from Eldoret city centre — come for an hour, stay for the weekend.</p>
+      <div class="hero-actions">
+        <a href="#contact" class="btn btn-gold">Reserve a Table</a>
+        <a href="#services" class="btn btn-ghost">Explore Services</a>
+      </div>
+      <div class="hero-meta">
+        <div><span>7 km</span><small>From Town</small></div>
+        <div><span>Fri</span><small>Live Band</small></div>
+        <div><span>Wed</span><small>Karaoke Night</small></div>
+        <div><span>Sun</span><small>Country Sunday</small></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= MARQUEE ================= -->
+<div class="marquee">
+  <div class="marquee-track">
+    <span>Nyama Choma</span><span>Live Band Fridays</span><span>Karaoke Wednesdays</span>
+    <span>Country Sundays</span><span>Wood-Fired Pizza</span><span>Pool Games</span>
+    <span>Kids' Fun Zone</span><span>Weddings &amp; Catering</span><span>Team Building</span>
+    <span>Car Wash</span>
+    <span>Nyama Choma</span><span>Live Band Fridays</span><span>Karaoke Wednesdays</span>
+    <span>Country Sundays</span><span>Wood-Fired Pizza</span><span>Pool Games</span>
+    <span>Kids' Fun Zone</span><span>Weddings &amp; Catering</span><span>Team Building</span>
+    <span>Car Wash</span>
+  </div>
+</div>
+
+<!-- ================= ABOUT ================= -->
+<section id="about">
+  <div class="container about-grid">
+    <div class="about-copy reveal">
+      <span class="eyebrow">Our Story</span>
+      <h2 class="serif" style="font-size:clamp(2rem,4vw,2.7rem);margin-bottom:1rem">Dedicated to Your Comfort &amp; Experience</h2>
+      <p>At <strong>Terra Marura</strong>, we believe a great escape should feel effortless. Tucked along Iten Road, just minutes from the heart of Eldoret, our hotel and grill brings together warm Kenyan hospitality, generous flavours, and the kind of relaxed atmosphere that turns a stopover into a story worth telling.</p>
+      <p>Our grounds are made for slowing down — whether you're here for a quiet night's rest, a long lunch with friends, or an evening around the grill watching the sun dip behind the hills. With ample secure parking, lush garden spaces, and a team that treats every guest like a regular, <strong>Terra Marura is where Eldoret comes to unwind.</strong></p>
+      <div class="about-stats">
+        <div class="stat"><b>12+</b><small>Comfortable Spaces</small></div>
+        <div class="stat"><b>17</b><small>Services Under One Roof</small></div>
+        <div class="stat"><b>7km</b><small>From City Centre</small></div>
+      </div>
+    </div>
+
+    <div class="about-media reveal">
+      <div class="media tall">
+        <img data-img="aboutRestaurant" alt="Restaurant seating at Terra Marura">
+      </div>
+      <div class="media short">
+        <img data-img="aboutSunset" alt="Sunset over Eldoret">
+      </div>
+      <div class="media short">
+        <img data-img="aboutOutdoor" alt="Outdoor dining area">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= DINING ================= -->
+<section id="dining" class="alt">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">The Grill</span>
+      <h2>The heart of Terra Marura.</h2>
+      <p>Our grill is the reason people keep coming back. Goat meat, beef and chicken, seasoned and slow-grilled over open flame — served with ugali, fries, kachumbari and the simple sides that make Kenyan barbecue unforgettable.</p>
+    </div>
+
+    <div class="grid-3">
+      <article class="card reveal">
+        <div class="media">
+          <img data-img="diningNyama" alt="Nyama choma platter">
+        </div>
+        <div class="card-body">
+          <h3>Nyama Choma</h3>
+          <p>Mbuzi, ng'ombe or kuku — grilled to order, chopped at the table, best enjoyed with a cold drink and good company.</p>
+        </div>
+      </article>
+
+      <article class="card reveal">
+        <div class="media">
+          <img data-img="diningPizza" alt="Fresh pizza">
+        </div>
+        <div class="card-body">
+          <h3>Pizza Services</h3>
+          <p>Freshly baked, generously topped and perfect for sharing — dine in, take away, or order for your private event.</p>
+        </div>
+      </article>
+
+      <article class="card reveal">
+        <div class="media">
+          <img data-img="diningBar" alt="Bar and beverages">
+        </div>
+        <div class="card-body">
+          <h3>Bar &amp; Beverages</h3>
+          <p>A well-stocked bar, cold beers, cocktails and soft drinks — served indoors, on the terrace or under the stars.</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SERVICES ================= -->
+<section id="services">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Our Services</span>
+      <h2>Everything your stay needs, under one roof.</h2>
+      <p>From a quiet dinner to a full wedding reception — Terra Marura has the space, the team and the flavour to make it work.</p>
+    </div>
+
+    <div class="services-grid">
+
+      <!-- 1 -->
+      <article class="svc reveal">
+        <div class="media"><img data-img="svcRestaurant" alt="Restaurant dining"></div>
+        <div class="svc-body">
+          <h3>Restaurant &amp; Dining</h3>
+          <p>Full-service dining with local favourites, grilled specials and generous portions served all day.</p>
+          <span class="badge gold">Daily</span>
+        </div>
+      </article>
+
+      <!-- 2 -->
+      <article class="svc reveal">
+        <div class="media"><img data-img="svcBar" alt="Bar and beverages"></div>
+        <div class="svc-body">
+          <h3>Bar &amp; Beverage Services</h3>
+          <p>Cold beers, cocktails, spirits and soft drinks from a well-stocked bar with friendly service.</p>
+          <span class="badge gold">Till Late</span>
+        </div>
+      </article>
+
+      <!-- 3 -->
+      <article class="svc reveal">
+        <div class="media"><img data-img="svcOutdoor" alt="Outdoor dining"></div>
+        <div class="svc-body">
+          <h3>Outdoor Dining Experience</h3>
+          <p>Garden tables, fresh air and sunset views — the best seat in the house is outside.</p>
+          <span class="badge">Garden</span>
+        </div>
+      </article>
+
+      <!-- 4 -->
+      <article class="svc reveal">
+        <div class="media"><img data-img="svcLiveMusic" alt="Live band"></div>
+        <div class="svc-body">
+          <h3>Live Music &amp; Entertainment</h3>
+          <p>Live band music every Friday night — good sound, great vibes and a dance floor that fills up fast.</p>
+          <span class="badge">Every Friday</span>
+        </div>
+      </article>
+
+      <!-- 5 -->
+      <article class="svc reveal">
+        <div class="media"><img data-img="svcKaraoke" alt="Karaoke night"></div>
+        <div class="svc-body">
+          <h3>Karaoke &amp; Games Nights</h3>
+          <p>Grab the mic, pick your song and own the night. Games, laughs and prizes every week.</p>
+          <span class="badge">Every Wednesday</span>
+        </div>
+      </article>
+
+      <!-- 6 -->
+      <article class="svc reveal">
+        <div class="media"><img data-img="svcFamily" alt="Family entertainment"></div>
+        <div class="svc-body">
+          <h3>Family Entertainment &amp; Country Sunday</h3>
+          <p>Bring the whole family out. Relaxed Sunday afternoons with music, food and a country-style atmosphere.</p>
+          <span class="badge">Every Sunday</span>
+        </div>
+      </article>
+
+      <!-- 7 -->
+      <article class="svc reveal">
+        <div class="media"><img data-img="svcKids" alt="Kids entertainment"></div>
+        <div class="svc-body">
+          <h3>Kids' Entertainment</h3>
+          <p>Outdoor games, horse riding, car racing and bike riding — plenty to keep the little ones busy and happy.</p>
+          <span class="badge">All Weekend</span>
+        </div>
+      </article>
+
+      <!-- 8 -->
+      <article class="svc reveal">
+        <div class="media"><img data-img="svcBirthday" alt="Birthday celebration"></div>
+        <div class="svc-body">
+          <h3>Birthday Celebrations</h3>
+          <p>Cake, décor, music and a table full of food — we help you throw a birthday people actually remember.</p>
+          <span class="badge">By Booking</span>
+        </div>
+      </article>
+
+      <!-- 9 -->
+      <article class="svc reveal">
+        <div class="media"><img data-img="svcPrivate" alt="Private party"></div>
+        <div class="svc-body">
+          <h3>Private Events &amp; Parties</h3>
+          <p>Your own space, your own crowd, your own vibe. Ideal for showers, send-offs and intimate celebrations.</p>
+          <span class="badge">By Booking</span>
+        </div>
+      </article>
+
+      <!-- 10 -->
+      <article class="svc reveal">
+        <div class="media"><img data-img="svcCorporate" alt="Corporate event"></div>
+        <div class="svc-body">
+          <h3>Corporate Events &amp; Meetings</h3>
+          <p>Quiet meeting spaces, reliable Wi-Fi, projectors on request and coffee that keeps the room awake.</p>
+          <span class="badge">Weekdays</span>
+        </div>
+      </article>
+
+      <!-- 11 -->
+      <article class="svc reveal">
+        <div class="media"><img data-img="svcPizza" alt="Pizza services"></div>
+        <div class="svc-body">
+          <h3>Pizza Services</h3>
+          <p>Hand-stretched, stone-baked pizzas with generous toppings — for dine-in, delivery or events.</p>
+          <span class="badge gold">Fresh Daily</span>
+        </div>
+      </article>
+
+      <!-- 12 -->
+      <article class="svc reveal">
+        <div class="media"><img data-img="svcFestive" alt="Festive events"></div>
+        <div class="svc-body">
+          <h3>Festive &amp; Special Events</h3>
+          <p>Christmas, New Year, Easter and everything in between — special menus, décor and programming.</p>
+          <span class="badge">Seasonal</span>
+        </div>
+      </article>
+
+      <!-- 13 -->
+      <article class="svc reveal">
+        <div class="media"><img data-img="svcPool" alt="Pool games"></div>
+        <div class="svc-body">
+          <h3>Pool Games</h3>
+          <p>Challenge your friends to a frame or two — pool tables ready, cues waiting, bragging rights on the line.</p>
+          <span class="badge">All Day</span>
+        </div>
+      </article>
+
+      <!-- 14 -->
+      <article class="svc reveal">
+        <div class="media"><img data-img="svcTeamBuilding" alt="Team building"></div>
+        <div class="svc-body">
+          <h3>Team Building</h3>
+          <p>Open grounds, activities and catering for company retreats, staff fun days and group challenges.</p>
+          <span class="badge">Group Rates</span>
+        </div>
+      </article>
+
+      <!-- 15 -->
+      <article class="svc reveal">
+        <div class="media"><img data-img="svcWedding" alt="Wedding reception"></div>
+        <div class="svc-body">
+          <h3>Wedding Receptions &amp; Outside Catering</h3>
+          <p>Garden receptions, full catering and a team that handles the details so you can enjoy your day.</p>
+          <span class="badge">By Booking</span>
+        </div>
+      </article>
+
+      <!-- 16 -->
+      <article class="svc reveal">
+        <div class="media"><img data-img="svcPhotoshoot" alt="Photoshoot and photobooth"></div>
+        <div class="svc-body">
+          <h3>Photoshoot &amp; Photobooth</h3>
+          <p>Scenic backdrops, golden-hour light and a photobooth setup for events and celebrations.</p>
+          <span class="badge">By Booking</span>
+        </div>
+      </article>
+
+      <!-- 17 -->
+      <article class="svc reveal">
+        <div class="media"><img data-img="svcCarWash" alt="Car wash services"></div>
+        <div class="svc-body">
+          <h3>Car Wash Services</h3>
+          <p>Get your car cleaned while you eat. Interior, exterior, full wash, plus tyre &amp; rim cleaning.</p>
+          <span class="badge gold">While You Dine</span>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ================= CAR WASH ================= -->
+<section id="carwash" class="alt">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Car Wash</span>
+      <h2>Clean car. Cold drink. Good deal.</h2>
+      <p>Drop your keys, grab a table and let us handle the rest. Our car wash runs alongside the grill, so you never have to wait around.</p>
+    </div>
+
+    <div class="wash-grid">
+      <div class="wash-item reveal">
+        <div class="media"><img data-img="washInterior" alt="Interior cleaning"></div>
+        <div>
+          <h4>Interior Cleaning</h4>
+          <p>Vacuuming, dashboard wipe-down and a fresh, clean cabin.</p>
+        </div>
+      </div>
+
+      <div class="wash-item reveal">
+        <div class="media"><img data-img="washExterior" alt="Exterior car washing"></div>
+        <div>
+          <h4>Exterior Car Washing</h4>
+          <p>Foam wash, rinse and hand dry for a streak-free finish.</p>
+        </div>
+      </div>
+
+      <div class="wash-item reveal">
+        <div class="media"><img data-img="washFull" alt="Full car wash"></div>
+        <div>
+          <h4>Full Car Wash</h4>
+          <p>Inside and out — the complete treatment, top to bottom.</p>
+        </div>
+      </div>
+
+      <div class="wash-item reveal">
+        <div class="media"><img data-img="washTyre" alt="Tyre and rim cleaning"></div>
+        <div>
+          <h4>Tyre &amp; Rim Cleaning</h4>
+          <p>Deep scrub and shine so your wheels match the rest of the car.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= GALLERY ================= -->
+<section id="gallery">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Gallery</span>
+      <h2>A look around Terra Marura.</h2>
+      <p>Tap any photo to view it larger. The vibe speaks for itself.</p>
+    </div>
+
+    <div class="gallery" id="galleryGrid">
+      <div class="g-item wide tall reveal"><img data-img="galMainVenue" alt="Main venue"><span>The Main Venue</span></div>
+      <div class="g-item reveal"><img data-img="galNyama" alt="Nyama choma"><span>Nyama Choma</span></div>
+      <div class="g-item reveal"><img data-img="galBar" alt="Bar"><span>Bar &amp; Drinks</span></div>
+      <div class="g-item reveal"><img data-img="galLiveBand" alt="Live band"><span>Live Band Friday</span></div>
+      <div class="g-item reveal"><img data-img="galPizza" alt="Pizza"><span>Fresh Pizza</span></div>
+      <div class="g-item wide reveal"><img data-img="galWedding" alt="Wedding reception"><span>Weddings &amp; Receptions</span></div>
+      <div class="g-item reveal"><img data-img="galRooms" alt="Hotel room"><span>Our Rooms</span></div>
+      <div class="g-item reveal"><img data-img="galOutdoor" alt="Outdoor dining"><span>Outdoor Dining</span></div>
+      <div class="g-item tall reveal"><img data-img="galPool" alt="Pool table"><span>Pool Games</span></div>
+      <div class="g-item reveal"><img data-img="galPhotobooth" alt="Photobooth"><span>Photobooth</span></div>
+      <div class="g-item reveal"><img data-img="galBirthday" alt="Birthday"><span>Birthdays</span></div>
+      <div class="g-item reveal"><img data-img="galTeamBuilding" alt="Team building"><span>Team Building</span></div>
+      <div class="g-item reveal"><img data-img="galSunset" alt="Sunset"><span>Golden Hour</span></div>
+      <div class="g-item reveal"><img data-img="galCarWash" alt="Car wash"><span>Car Wash</span></div>
+      <div class="g-item reveal"><img data-img="galGrill" alt="Grilled food"><span>From The Grill</span></div>
+      <div class="g-item reveal"><img data-img="galRestaurant" alt="Restaurant"><span>Restaurant</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= PACKAGES ================= -->
+<section id="packages" class="alt">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Experiences</span>
+      <h2>Make the most of your time with us.</h2>
+      <p>Whether you're passing through or staying the weekend, here are simple ways to enjoy Terra Marura.</p>
+    </div>
+
+    <div class="pack-grid">
+      <div class="pack featured reveal">
+        <span class="tag">Most Popular</span>
+        <h3>The Sunset Grill Package</h3>
+        <p>The full Terra Marura evening — garden table, grill platter for two, and drinks as the sun goes down.</p>
+        <ul>
+          <li>Nyama choma platter for two</li>
+          <li>Reserved garden table</li>
+          <li>Two drinks of your choice</li>
+          <li>Sunset seating, no rush</li>
+        </ul>
+        <a href="#contact" class="btn btn-gold">Book This</a>
+      </div>
+
+      <div class="pack reveal">
+        <span class="tag">Overnight</span>
+        <h3>Weekend Escape</h3>
+        <p>A comfortable stay, breakfast, and a late checkout so you can actually rest.</p>
+        <ul>
+          <li>One night stay</li>
+          <li>Breakfast for two</li>
+          <li>Late checkout on request</li>
+          <li>Access to all weekend entertainment</li>
+        </ul>
+        <a href="#contact" class="btn btn-ghost">Book This</a>
+      </div>
+
+      <div class="pack reveal">
+        <span class="tag">Groups</span>
+        <h3>Group Gathering</h3>
+        <p>Space for friends, family or colleagues — with grill platters and a relaxed social atmosphere.</p>
+        <ul>
+          <li>Reserved section for your group</li>
+          <li>Sharing grill platters</li>
+          <li>Pool tables &amp; games access</li>
+          <li>Team building add-on available</li>
+        </ul>
+        <a href="#contact" class="btn btn-ghost">Enquire</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= REVIEWS ================= -->
+<section id="reviews">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Guest Reviews</span>
+      <h2>Real words from real guests.</h2>
+      <p>Here's what people say after an evening — or a weekend — at Terra Marura. Been in recently? We'd love to hear how it went.</p>
+    </div>
+
+    <div class="rev-grid">
+      <div class="rev reveal">
+        <div class="stars">★★★★★</div>
+        <p>"The nyama choma is honestly the best I've had in Eldoret. We came for lunch and ended up staying for the live band. Great atmosphere, friendly staff."</p>
+        <footer><span class="avatar">JM</span><span><b>James M.</b><small>Eldoret</small></span></footer>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CONTACT ================= -->
+<section id="contact" class="alt">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Get In Touch</span>
+      <h2>Questions? We're a message away.</h2>
+      <p>Ask about a table for the grill, or plan a group visit — reach us whichever way suits you.</p>
+    </div>
+
+    <div class="contact-grid">
+      <div class="contact-info reveal">
+        <div class="info-row">
+          <div class="info-ico">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
+          </div>
+          <div><b>Call or WhatsApp</b><span><a href="tel:+254740250696">+254 740 250 696</a></span></div>
+        </div>
+
+        <div class="info-row">
+          <div class="info-ico">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M21 10c0 7-9 12-9 12s-9-5-9-12a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          </div>
+          <div><b>Find Us</b><span>Iten Road, Eldoret — 7 km from the city centre</span></div>
+        </div>
+
+        <div class="info-row">
+          <div class="info-ico">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+          </div>
+          <div><b>Opening Hours</b><span>Monday – Sunday · 8:00 AM til late</span></div>
+        </div>
+
+        <div class="info-row">
+          <div class="info-ico">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 4h16v12H7l-3 3V4z"/></svg>
+          </div>
+          <div><b>Follow Us</b><span>Facebook · Instagram · TikTok — @terramarura</span></div>
+        </div>
+      </div>
+
+      <form id="bookingForm" class="reveal">
+        <div class="form-row">
+          <div class="field">
+            <label for="name">Full Name</label>
+            <input type="text" id="name" name="name" placeholder="Your name" required>
+          </div>
+          <div class="field">
+            <label for="phone">Phone</label>
+            <input type="tel" id="phone" name="phone" placeholder="07XX XXX XXX" required>
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="field">
+            <label for="date">Date</label>
+            <input type="date" id="date" name="date" required>
+          </div>
+          <div class="field">
+            <label for="guests">Guests</label>
+            <input type="number" id="guests" name="guests" min="1" value="2" required>
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="service">What do you need?</label>
+          <select id="service" name="service">
+            <option>Table reservation — Restaurant &amp; Grill</option>
+            <option>Live Band Friday</option>
+            <option>Karaoke Wednesday</option>
+            <option>Country Sunday</option>
+            <option>Birthday celebration</option>
+            <option>Private event / party</option>
+            <option>Corporate event / meeting</option>
+            <option>Wedding reception / catering</option>
+            <option>Team building</option>
+            <option>Photoshoot / photobooth</option>
+            <option>Car wash</option>
+            <option>Something else</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" placeholder="Tell us a little about what you need..."></textarea>
+        </div>
+
+        <button type="submit" class="btn btn-gold" style="width:100%;justify-content:center">Send Booking Request</button>
+        <p class="form-note">We usually reply within a few minutes during opening hours.</p>
+        <div class="form-success" id="formSuccess">
+          ✅ Asante sana! Your request has been noted. Our team will call or WhatsApp you shortly on the number you provided.
+        </div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer class="site">
+  <div class="container">
+    <div class="foot-grid">
+      <div>
+        <a href="#top" class="brand" style="margin-bottom:1rem">
+          <span class="brand-mark">
+            <svg viewBox="0 0 24 24" fill="none" stroke="#1a1206" stroke-width="2" stroke-linecap="round">
+              <circle cx="12" cy="12" r="4"/>
+              <path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M19.1 4.9l-1.4 1.4M6.3 17.7l-1.4 1.4"/>
+            </svg>
+          </span>
+          <span>Terra Marura<small>Hotel · Bar · Grill</small></span>
+        </a>
+        <p>Comfortable stays, legendary nyama choma and sunsets that stay with you. Iten Road, Eldoret — 7 km from the city centre.</p>
+      </div>
+
+      <div>
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#dining">Dining</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#packages">Packages</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Services</h4>
+        <ul>
+          <li><a href="#services">Restaurant &amp; Bar</a></li>
+          <li><a href="#services">Events &amp; Parties</a></li>
+          <li><a href="#services">Weddings &amp; Catering</a></li>
+          <li><a href="#carwash">Car Wash</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="tel:+254740250696">+254 740 250 696</a></li>
+          <li>Iten Road, Eldoret</li>
+          <li>Open Daily · 8:00 AM – Late</li>
+          <li>@terramarura</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="foot-bottom">
+      <span>© <span id="year"></span> Terra Marura. All rights reserved.</span>
+      <span>Hotel · Bar · Grill · Events · Car Wash</span>
+    </div>
+  </div>
+</footer>
+
+<!-- ================= LIGHTBOX ================= -->
+<div class="lightbox" id="lightbox">
+  <button class="lb-close" id="lbClose" aria-label="Close">&times;</button>
+  <img src="" alt="Gallery image">
+</div>
+
+<script>
+/* ============================================================
+   📸 IMAGE LINKS — CHANGE YOUR PHOTOS HERE
+   ------------------------------------------------------------
+   Every image on the page is listed below.
+   To swap a photo, simply replace the URL next to its label.
+   The label tells you exactly where that image appears on the site.
+
+   TIP: Keep the same URL format — just paste your new link
+   (e.g. from your hosting, Google Drive direct link, etc.)
+   ============================================================ */
+const IMAGES = {
+
+  /* ---------- HERO (big background at the top) ---------- */
+  hero: "https://i.pinimg.com/736x/94/13/c2/9413c283a937fde70f6200f6d435468a.jpg",
+
+  /* ---------- ABOUT SECTION (3 photos) ---------- */
+  aboutRestaurant: "https://i.pinimg.com/736x/86/73/74/8673740c022133b5310eb406b21565c5.jpg",  // tall photo
+  aboutSunset:     "https://i.pinimg.com/736x/7d/cf/be/7dcfbe4c36c28510fe53ab2f154b743e.jpg",  // small photo top
+  aboutOutdoor:    "https://i.pinimg.com/736x/23/80/5d/23805de4130334cafeb189033755cd79.jpg",  // small photo bottom
+
+  /* ---------- DINING SECTION (3 cards) ---------- */
+  diningNyama: "https://images.unsplash.com/photo-1529193591184-b1d58069ecdd?auto=format&fit=crop&w=900&q=80",  // Nyama Choma
+  diningPizza: "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=900&q=80",  // Pizza Services
+  diningBar:   "blob:https://www.pinterest.com/7805a302-f158-45b2-8d67-453cdd030bbe",  // Bar & Beverages
+
+  /* ---------- SERVICES SECTION (17 cards, in order) ---------- */
+  svcRestaurant:  "https://i.pinimg.com/736x/8f/51/d6/8f51d605ef2a3bb3ba6b810f2911fbcb.jpg",  // Restaurant & Dining
+  svcBar:         "blob:https://www.pinterest.com/58452485-abcf-4ecc-98bb-0d0a8426ba4d",  // Bar & Beverage Services
+  svcOutdoor:     "https://i.pinimg.com/736x/7e/20/cd/7e20cd3136659dde4d730e868965c673.jpg",  // Outdoor Dining Experience
+  svcLiveMusic:   "https://i.pinimg.com/736x/31/1f/87/311f8763784556cdbd1f8f93f7d58114.jpg",  // Live Music & Entertainment
+  svcKaraoke:     "https://i.pinimg.com/736x/11/8d/b5/118db5bbb1d0c27f3fac9f87cee37ede.jpg",  // Karaoke & Games Nights
+  svcFamily:      "https://i.pinimg.com/1200x/47/a0/d8/47a0d81bb8958003bb72b7a1b94eadaa.jpg",  // Family Entertainment & Country Sunday
+  svcKids:        "https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?auto=format&fit=crop&w=700&q=80",  // Kids' Entertainment
+  svcBirthday:    "https://i.pinimg.com/736x/7e/a6/0e/7ea60e3752aad9fe2c5e476273a40e6d.jpg",  // Birthday Celebrations
+  svcPrivate:     "https://i.pinimg.com/1200x/4c/8a/7b/4c8a7bfd971e8751d9634a286544e18a.jpg",  // Private Events & Parties
+  svcCorporate:   "https://images.unsplash.com/photo-1540575467063-178a50c2df87?auto=format&fit=crop&w=700&q=80",  // Corporate Events & Meetings
+  svcPizza:       "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=700&q=80",  // Pizza Services
+  svcFestive:     "https://i.pinimg.com/736x/2e/cf/97/2ecf977113120847432e6f1e752c302c.jpg",  // Festive & Special Events
+  svcPool:        "https://i.pinimg.com/736x/21/92/a0/2192a0076ad2fd5b6bbe79414619a846.jpg",  // Pool Games
+  svcTeamBuilding:"https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=700&q=80",  // Team Building
+  svcWedding:     "https://i.pinimg.com/1200x/19/99/6d/19996d385efaf7b617be706243b819bf.jpg",  // Wedding Receptions & Outside Catering
+  svcPhotoshoot:  "https://i.pinimg.com/1200x/72/55/3d/72553d6ebbed688d1fdc70eacd51dfb5.jpg",  // Photoshoot & Photobooth
+  svcCarWash:     "blob:https://www.pinterest.com/6e0678cd-9f33-4cc5-aa9d-4c97825a1e04",  // Car Wash Services
+
+  /* ---------- CAR WASH SECTION (4 cards) ---------- */
+  washInterior: "https://i.pinimg.com/1200x/f0/da/5b/f0da5b50f3c9b27b39a972eabe75e95d.jpg",  // Interior Cleaning
+  washExterior: "https://images.unsplash.com/photo-1607860108855-64acf2078ed9?auto=format&fit=crop&w=700&q=80",  // Exterior Car Washing
+ 
+
+  /* ---------- GALLERY SECTION (16 photos, in order) ---------- */
+  galMainVenue:    "https://www.pinterest.com/c136a9c1-2f83-4888-b413-7e1f459cd4fe",  // The Main Venue
+  galNyama:        "https://i.pinimg.com/736x/8f/0b/78/8f0b78cf202a0c9d05899fe5a1134c50.jpg",   // Nyama Choma
+  galBar:          "https://i.pinimg.com/736x/d1/07/95/d10795da0a6bd46d4050fe0fdda96eea.jpg",   // Bar & Drinks
+  galLiveBand:     "https://i.pinimg.com/736x/de/0b/03/de0b036dfea10585bcc5f5b2412f9bd5.jpg",   // Live Band Friday
+  galPizza:        "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=800&q=80",   // Fresh Pizza
+ 
+
+/* ============================================================
+   Below this line: nothing to edit. This just applies the links.
+   ============================================================ */
+document.querySelectorAll('img[data-img]').forEach(img => {
+  const key = img.getAttribute('data-img');
+  if (IMAGES[key]) img.src = IMAGES[key];
+});
+
+/* ---------- Year ---------- */
+document.getElementById('year').textContent = new Date().getFullYear();
+
+/* ---------- Sticky nav ---------- */
+const nav = document.getElementById('nav');
+const onScroll = () => nav.classList.toggle('scrolled', window.scrollY > 40);
+onScroll();
+window.addEventListener('scroll', onScroll, {passive:true});
+
+/* ---------- Mobile menu ---------- */
+const burger = document.getElementById('burger');
+const navLinks = document.getElementById('navLinks');
+burger.addEventListener('click', () => {
+  burger.classList.toggle('open');
+  navLinks.classList.toggle('open');
+});
+navLinks.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+  burger.classList.remove('open');
+  navLinks.classList.remove('open');
+}));
+
+/* ---------- Reveal on scroll ---------- */
+const io = new IntersectionObserver((entries) => {
+  entries.forEach((entry, i) => {
+    if (entry.isIntersecting) {
+      entry.target.style.transitionDelay = (i * 60) + 'ms';
+      entry.target.classList.add('in');
+      io.unobserve(entry.target);
+    }
+  });
+}, {threshold: 0.12, rootMargin: '0px 0px -60px 0px'});
+
+document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+
+/* ---------- Lightbox ---------- */
+const lightbox = document.getElementById('lightbox');
+const lbImg = lightbox.querySelector('img');
+document.querySelectorAll('#galleryGrid .g-item').forEach(item => {
+  item.addEventListener('click', () => {
+    const img = item.querySelector('img');
+    lbImg.src = img.src.replace(/w=\d+/, 'w=1600');
+    lbImg.alt = img.alt;
+    lightbox.classList.add('open');
+    document.body.style.overflow = 'hidden';
+  });
+});
+function closeLightbox(){
+  lightbox.classList.remove('open');
+  document.body.style.overflow = '';
+}
+document.getElementById('lbClose').addEventListener('click', closeLightbox);
+lightbox.addEventListener('click', e => { if (e.target === lightbox) closeLightbox(); });
+document.addEventListener('keydown', e => { if (e.key === 'Escape') closeLightbox(); });
+
+/* ---------- Booking form ---------- */
+const form = document.getElementById('bookingForm');
+const success = document.getElementById('formSuccess');
+form.addEventListener('submit', e => {
+  e.preventDefault();
+  success.classList.add('show');
+  form.querySelector('button[type="submit"]').textContent = 'Request Sent ✓';
+  setTimeout(() => {
+    form.reset();
+    form.querySelector('button[type="submit"]').textContent = 'Send Booking Request';
+    success.classList.remove('show');
+  }, 6000);
+});
+
+/* ---------- Graceful image fallback ---------- */
+document.querySelectorAll('img').forEach(img => {
+  img.addEventListener('error', () => { img.style.opacity = '0'; });
+});
+</script>
+
+</body>
+</html>
