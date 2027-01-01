@@ -1,0 +1,1669 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About Us | Terra Marura — Hotel, Bar &amp; Grill, Eldoret</title>
+<meta name="description" content="The story behind Terra Marura — a hotel, bar and grill on Iten Road, Eldoret. Warm Kenyan hospitality, legendary nyama choma, live music and sunsets worth the drive.">
+<meta name="theme-color" content="#0b0908">
+
+<meta property="og:type" content="website">
+<meta property="og:title" content="About Terra Marura — Hotel, Bar &amp; Grill, Eldoret">
+<meta property="og:description" content="The story behind the grill. Warm Kenyan hospitality on Iten Road, Eldoret.">
+<meta property="og:locale" content="en_KE">
+
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230b0908'/%3E%3Ccircle cx='16' cy='16' r='7' fill='%23d8a24a'/%3E%3C/svg%3E">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+/* ==========================================================
+   TOKENS
+   ========================================================== */
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+
+:root{
+  --bg:#0b0908;
+  --bg-2:#100e0b;
+  --surface:#161310;
+  --surface-2:#1c1813;
+  --line:rgba(245,239,229,.08);
+  --line-2:rgba(245,239,229,.16);
+  --cream:#f5efe5;
+  --cream-dim:#d8cdbe;
+  --muted:#a2957f;
+  --gold:#d8a24a;
+  --gold-2:#f2cd8e;
+  --terra:#c15a2c;
+  --radius:20px;
+  --radius-sm:14px;
+  --shadow:0 24px 60px -14px rgba(0,0,0,.65);
+  --shadow-sm:0 10px 30px -10px rgba(0,0,0,.5);
+  --max:1240px;
+  --ease:cubic-bezier(.22,.7,.24,1);
+}
+
+html{
+  -webkit-text-size-adjust:100%;
+  scroll-behavior:smooth;
+  scroll-padding-top:100px;
+}
+
+body{
+  font-family:'Inter',system-ui,-apple-system,sans-serif;
+  background:var(--bg);
+  color:var(--cream);
+  line-height:1.65;
+  overflow-x:hidden;
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+}
+
+body::after{
+  content:"";
+  position:fixed;
+  inset:0;
+  z-index:9000;
+  pointer-events:none;
+  opacity:.03;
+  mix-blend-mode:overlay;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='220' height='220' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+ul{list-style:none}
+button{font-family:inherit}
+::selection{background:var(--gold);color:#1a1206}
+
+h1,h2,h3,h4,.serif{
+  font-family:'Playfair Display',Georgia,serif;
+  font-weight:600;
+  line-height:1.15;
+  letter-spacing:-.01em;
+}
+
+.container{
+  width:100%;
+  max-width:var(--max);
+  margin-inline:auto;
+  padding-inline:clamp(18px,4vw,32px);
+}
+
+/* ==========================================================
+   SCROLL PROGRESS
+   ========================================================== */
+.progress{
+  position:fixed;
+  inset:0 auto auto 0;
+  height:2px;
+  width:0;
+  z-index:200;
+  background:linear-gradient(90deg,var(--terra),var(--gold),var(--gold-2));
+  box-shadow:0 0 12px rgba(216,162,74,.55);
+  transition:width .08s linear;
+}
+
+/* ==========================================================
+   BUTTONS
+   ========================================================== */
+.btn{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  gap:.6rem;
+  padding:.9rem 1.7rem;
+  border-radius:999px;
+  font-size:.88rem;
+  font-weight:600;
+  letter-spacing:.015em;
+  border:1px solid transparent;
+  cursor:pointer;
+  transition:transform .3s var(--ease),background .3s var(--ease),
+             color .3s var(--ease),border-color .3s var(--ease),
+             box-shadow .3s var(--ease);
+  white-space:nowrap;
+}
+.btn svg{width:15px;height:15px;transition:transform .3s var(--ease)}
+.btn:hover{transform:translateY(-2px)}
+.btn:hover svg{transform:translateX(4px)}
+.btn:focus-visible{outline:2px solid var(--gold-2);outline-offset:3px}
+
+.btn-gold{
+  background:linear-gradient(135deg,var(--gold-2),var(--gold) 55%,#b9832f);
+  color:#1a1206;
+  box-shadow:0 10px 30px -12px rgba(216,162,74,.85);
+}
+.btn-gold:hover{box-shadow:0 16px 38px -12px rgba(216,162,74,1)}
+
+.btn-ghost{
+  border-color:rgba(245,239,229,.26);
+  color:var(--cream);
+  background:rgba(245,239,229,.04);
+  backdrop-filter:blur(8px);
+}
+.btn-ghost:hover{
+  border-color:var(--gold);
+  color:var(--gold-2);
+  background:rgba(216,162,74,.08);
+}
+
+/* ==========================================================
+   NAV
+   ========================================================== */
+.nav{
+  position:fixed;
+  inset:0 0 auto 0;
+  z-index:120;
+  padding:.35rem 0;
+  transition:background .4s var(--ease),box-shadow .4s var(--ease),
+             backdrop-filter .4s var(--ease);
+}
+.nav.scrolled{
+  background:rgba(10,8,7,.88);
+  backdrop-filter:blur(18px) saturate(140%);
+  box-shadow:0 1px 0 var(--line), 0 10px 40px -20px rgba(0,0,0,.9);
+}
+.nav-inner{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:1rem;
+  padding-block:.75rem;
+}
+
+.brand{
+  display:flex;
+  align-items:center;
+  gap:.8rem;
+  font-family:'Playfair Display',serif;
+  font-size:1.16rem;
+  letter-spacing:.01em;
+  flex-shrink:0;
+}
+.brand-mark{
+  width:42px;height:42px;flex:0 0 42px;
+  border-radius:13px;
+  background:linear-gradient(145deg,#f6d5a0,#d8a24a 45%,#c15a2c 88%);
+  display:grid;place-items:center;
+  box-shadow:0 8px 22px -8px rgba(216,162,74,.75),
+             inset 0 1px 0 rgba(255,255,255,.45);
+  transition:transform .5s var(--ease);
+}
+.brand:hover .brand-mark{transform:rotate(-8deg) scale(1.05)}
+.brand-mark svg{width:22px;height:22px;color:#1a1206}
+.brand small{
+  display:block;
+  font-family:'Inter',sans-serif;
+  font-size:.56rem;
+  letter-spacing:.26em;
+  color:var(--muted);
+  text-transform:uppercase;
+  line-height:1.4;
+  margin-top:1px;
+}
+
+.nav-links{display:flex;align-items:center;gap:.15rem}
+.nav-links a{
+  position:relative;
+  font-size:.82rem;
+  font-weight:500;
+  letter-spacing:.03em;
+  color:#e6dcd0;
+  padding:.6rem .9rem;
+  border-radius:999px;
+  transition:color .25s var(--ease),background .25s var(--ease);
+}
+.nav-links a::after{
+  content:"";
+  position:absolute;
+  left:50%;bottom:.34rem;
+  width:0;height:1.5px;
+  background:var(--gold);
+  border-radius:2px;
+  transform:translateX(-50%);
+  transition:width .3s var(--ease);
+}
+.nav-links a:hover{color:var(--gold-2)}
+.nav-links a:hover::after,
+.nav-links a.active::after{width:18px}
+.nav-links a.active{color:var(--gold-2)}
+
+.nav-right{display:flex;align-items:center;gap:.6rem}
+.nav-cta{display:inline-flex;padding:.75rem 1.35rem;font-size:.82rem}
+
+.burger{
+  display:none;
+  background:none;
+  border:0;
+  cursor:pointer;
+  padding:.5rem;
+  border-radius:10px;
+  transition:background .25s;
+}
+.burger:hover{background:rgba(245,239,229,.06)}
+.burger span{
+  display:block;
+  width:24px;height:2px;
+  background:var(--cream);
+  margin:5px 0;
+  border-radius:2px;
+  transition:transform .35s var(--ease),opacity .25s;
+}
+.burger.open span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.burger.open span:nth-child(2){opacity:0}
+.burger.open span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+
+/* ==========================================================
+   ABOUT HERO
+   ========================================================== */
+.about-hero{
+  position:relative;
+  min-height:88svh;
+  display:flex;
+  align-items:flex-end;
+  padding:11rem 0 5rem;
+  overflow:hidden;
+  isolation:isolate;
+}
+.about-hero-bg{
+  position:absolute;
+  inset:0;
+  z-index:-2;
+  background:linear-gradient(135deg,#2a221b,#3d2e20);
+}
+.about-hero-bg img{
+  width:100%;height:100%;
+  object-fit:cover;
+  transform:scale(1.06);
+  animation:slowzoom 26s ease-in-out infinite alternate;
+  will-change:transform;
+}
+@keyframes slowzoom{to{transform:scale(1.16)}}
+
+.about-hero::before{
+  content:"";
+  position:absolute;
+  inset:0;
+  z-index:-1;
+  background:
+    linear-gradient(102deg,rgba(8,7,6,.96) 6%,rgba(8,7,6,.72) 46%,rgba(8,7,6,.3) 100%),
+    linear-gradient(to top,rgba(8,7,6,.98) 2%,transparent 62%),
+    radial-gradient(90% 70% at 80% 18%,rgba(216,162,74,.16),transparent 62%);
+}
+
+.hero-copy{max-width:800px}
+
+.eyebrow{
+  display:inline-flex;
+  align-items:center;
+  gap:.7rem;
+  font-size:.68rem;
+  letter-spacing:.26em;
+  text-transform:uppercase;
+  color:var(--gold);
+  font-weight:600;
+  margin-bottom:1.5rem;
+}
+.eyebrow::before{
+  content:"";
+  width:36px;height:1px;
+  background:linear-gradient(90deg,var(--gold),transparent);
+}
+
+.about-hero h1{
+  font-size:clamp(2.6rem,7vw,4.8rem);
+  letter-spacing:-.025em;
+  margin-bottom:1.4rem;
+  text-shadow:0 24px 60px rgba(0,0,0,.55);
+}
+.about-hero h1 em{
+  font-style:italic;
+  background:linear-gradient(105deg,var(--gold-2),var(--gold) 60%,var(--terra));
+  -webkit-background-clip:text;
+  background-clip:text;
+  color:transparent;
+}
+
+.about-hero p{
+  font-size:clamp(1rem,1.55vw,1.14rem);
+  color:#ddd3c6;
+  max-width:58ch;
+  font-weight:300;
+  margin-bottom:2rem;
+  line-height:1.75;
+}
+
+.hero-actions{
+  display:flex;
+  flex-wrap:wrap;
+  gap:.85rem;
+}
+
+/* Breadcrumb */
+.crumbs{
+  display:flex;
+  align-items:center;
+  gap:.6rem;
+  font-size:.72rem;
+  letter-spacing:.12em;
+  text-transform:uppercase;
+  color:var(--muted);
+  margin-bottom:1.6rem;
+}
+.crumbs a{transition:color .25s}
+.crumbs a:hover{color:var(--gold-2)}
+.crumbs span{color:var(--gold)}
+.crumbs i{
+  display:block;
+  width:4px;height:4px;
+  border-radius:50%;
+  background:var(--muted);
+  opacity:.5;
+}
+
+/* ==========================================================
+   SECTIONS
+   ========================================================== */
+section{
+  padding:clamp(5rem,9vw,8rem) 0;
+  position:relative;
+}
+.alt{background:var(--bg-2)}
+
+.section-head{
+  max-width:680px;
+  margin-bottom:clamp(2.5rem,5vw,3.8rem);
+}
+.section-head h2{
+  font-size:clamp(2rem,4.4vw,3.05rem);
+  letter-spacing:-.02em;
+  margin-bottom:1rem;
+}
+.section-head p{
+  color:var(--muted);
+  font-weight:300;
+  font-size:1.02rem;
+  line-height:1.75;
+}
+
+/* ==========================================================
+   STORY
+   ========================================================== */
+.story-grid{
+  display:grid;
+  grid-template-columns:1.02fr .98fr;
+  gap:clamp(2.5rem,5vw,4.5rem);
+  align-items:center;
+}
+.story-copy h2{
+  font-size:clamp(1.9rem,3.6vw,2.7rem);
+  margin-bottom:1.3rem;
+}
+.story-copy p{
+  color:var(--muted);
+  font-weight:300;
+  margin-bottom:1.15rem;
+  line-height:1.85;
+}
+.story-copy p strong{color:var(--cream);font-weight:500}
+
+.pull-quote{
+  margin:2rem 0;
+  padding:1.4rem 1.6rem;
+  border-left:2px solid var(--gold);
+  background:linear-gradient(90deg,rgba(216,162,74,.08),transparent 72%);
+  border-radius:0 12px 12px 0;
+}
+.pull-quote p{
+  font-family:'Playfair Display',serif;
+  font-style:italic;
+  font-size:1.2rem;
+  color:var(--cream);
+  line-height:1.55;
+  margin:0;
+}
+.pull-quote cite{
+  display:block;
+  margin-top:.7rem;
+  font-style:normal;
+  font-size:.7rem;
+  letter-spacing:.18em;
+  text-transform:uppercase;
+  color:var(--gold);
+  font-weight:600;
+}
+
+.story-media{
+  display:grid;
+  grid-template-columns:1.1fr 1fr;
+  grid-auto-rows:174px;
+  gap:1rem;
+  position:relative;
+}
+.m{
+  border-radius:var(--radius);
+  overflow:hidden;
+  background:linear-gradient(135deg,#2a221b,#3d2e20);
+  position:relative;
+}
+.m img{
+  width:100%;height:100%;
+  object-fit:cover;
+  transition:transform .9s var(--ease);
+}
+.m:hover img{transform:scale(1.07)}
+.m1{grid-row:span 2}
+.m::after{
+  content:"";
+  position:absolute;
+  inset:0;
+  background:linear-gradient(to top,rgba(8,7,6,.35),transparent 55%);
+  pointer-events:none;
+}
+
+.story-float{
+  position:absolute;
+  left:-8px;
+  bottom:-18px;
+  background:rgba(16,14,11,.92);
+  border:1px solid rgba(216,162,74,.35);
+  border-radius:14px;
+  padding:.85rem 1.2rem;
+  backdrop-filter:blur(14px);
+  box-shadow:var(--shadow-sm);
+  display:flex;
+  align-items:center;
+  gap:.75rem;
+  z-index:3;
+}
+.story-float b{
+  font-family:'Playfair Display',serif;
+  font-size:1.35rem;
+  color:var(--gold-2);
+  line-height:1;
+}
+.story-float small{
+  font-size:.63rem;
+  letter-spacing:.16em;
+  text-transform:uppercase;
+  color:var(--muted);
+  line-height:1.5;
+}
+
+/* ==========================================================
+   STATS STRIP
+   ========================================================== */
+.stats-strip{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(160px,1fr));
+  gap:1rem;
+  margin-top:3rem;
+}
+.stat{
+  background:linear-gradient(160deg,var(--surface-2),var(--surface));
+  border:1px solid var(--line);
+  border-radius:var(--radius-sm);
+  padding:1.5rem 1rem;
+  text-align:center;
+  transition:transform .35s var(--ease),border-color .35s var(--ease);
+}
+.stat:hover{transform:translateY(-4px);border-color:rgba(216,162,74,.4)}
+.stat b{
+  display:block;
+  font-family:'Playfair Display',serif;
+  font-size:2.1rem;
+  color:var(--gold-2);
+  line-height:1.1;
+}
+.stat small{
+  font-size:.64rem;
+  letter-spacing:.16em;
+  text-transform:uppercase;
+  color:var(--muted);
+  display:block;
+  margin-top:.3rem;
+}
+
+/* ==========================================================
+   VALUES
+   ========================================================== */
+.values-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:1.3rem;
+}
+.value{
+  background:linear-gradient(170deg,var(--surface-2),var(--surface));
+  border:1px solid var(--line);
+  border-radius:var(--radius);
+  padding:2rem 1.7rem;
+  position:relative;
+  overflow:hidden;
+  transition:transform .35s var(--ease),border-color .35s var(--ease),
+             box-shadow .35s var(--ease);
+}
+.value:hover{
+  transform:translateY(-7px);
+  border-color:rgba(216,162,74,.42);
+  box-shadow:var(--shadow);
+}
+.value::before{
+  content:"";
+  position:absolute;
+  top:-70px;right:-70px;
+  width:180px;height:180px;
+  background:radial-gradient(circle,rgba(216,162,74,.16),transparent 70%);
+  opacity:0;
+  transition:opacity .4s var(--ease);
+  pointer-events:none;
+}
+.value:hover::before{opacity:1}
+
+.value-num{
+  font-family:'Playfair Display',serif;
+  font-size:.85rem;
+  font-weight:600;
+  color:var(--gold);
+  letter-spacing:.1em;
+  display:block;
+  margin-bottom:1.2rem;
+}
+.value-ico{
+  width:46px;height:46px;
+  border-radius:13px;
+  display:grid;place-items:center;
+  background:rgba(216,162,74,.11);
+  border:1px solid rgba(216,162,74,.3);
+  color:var(--gold);
+  margin-bottom:1.1rem;
+  transition:background .3s var(--ease),transform .3s var(--ease);
+}
+.value:hover .value-ico{
+  background:rgba(216,162,74,.2);
+  transform:translateY(-2px) rotate(-4deg);
+}
+.value h3{
+  font-size:1.22rem;
+  margin-bottom:.6rem;
+}
+.value p{
+  color:var(--muted);
+  font-size:.9rem;
+  font-weight:300;
+  line-height:1.75;
+}
+
+/* ==========================================================
+   TIMELINE
+   ========================================================== */
+.timeline{
+  position:relative;
+  max-width:880px;
+  margin-inline:auto;
+  padding-left:2.2rem;
+}
+.timeline::before{
+  content:"";
+  position:absolute;
+  left:0;
+  top:.4rem;
+  bottom:.4rem;
+  width:1px;
+  background:linear-gradient(to bottom,
+    transparent,
+    rgba(216,162,74,.45) 8%,
+    rgba(216,162,74,.45) 92%,
+    transparent);
+}
+.tl-item{
+  position:relative;
+  padding-bottom:2.6rem;
+}
+.tl-item:last-child{padding-bottom:0}
+.tl-item::before{
+  content:"";
+  position:absolute;
+  left:-2.2rem;
+  top:.42rem;
+  width:11px;height:11px;
+  border-radius:50%;
+  background:var(--bg);
+  border:2px solid var(--gold);
+  box-shadow:0 0 0 4px rgba(216,162,74,.12);
+  transform:translateX(-5px);
+  transition:box-shadow .3s var(--ease),background .3s var(--ease);
+}
+.tl-item:hover::before{
+  background:var(--gold);
+  box-shadow:0 0 0 6px rgba(216,162,74,.2);
+}
+.tl-year{
+  font-family:'Playfair Display',serif;
+  font-size:.86rem;
+  font-weight:600;
+  letter-spacing:.14em;
+  color:var(--gold);
+  margin-bottom:.4rem;
+  display:block;
+}
+.tl-item h3{
+  font-size:1.22rem;
+  margin-bottom:.5rem;
+}
+.tl-item p{
+  color:var(--muted);
+  font-size:.92rem;
+  font-weight:300;
+  line-height:1.8;
+  max-width:60ch;
+}
+
+/* ==========================================================
+   TEAM
+   ========================================================== */
+.team-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+  gap:1.4rem;
+}
+.member{
+  background:linear-gradient(170deg,var(--surface-2),var(--surface));
+  border:1px solid var(--line);
+  border-radius:var(--radius);
+  overflow:hidden;
+  transition:transform .35s var(--ease),border-color .35s var(--ease),
+             box-shadow .35s var(--ease);
+}
+.member:hover{
+  transform:translateY(-7px);
+  border-color:rgba(216,162,74,.4);
+  box-shadow:var(--shadow);
+}
+.member-photo{
+  aspect-ratio:4/5;
+  overflow:hidden;
+  background:linear-gradient(135deg,#2a221b,#3d2e20);
+  position:relative;
+}
+.member-photo img{
+  width:100%;height:100%;
+  object-fit:cover;
+  transition:transform .9s var(--ease),filter .5s var(--ease);
+  filter:grayscale(.35) contrast(1.02);
+}
+.member:hover .member-photo img{
+  transform:scale(1.06);
+  filter:grayscale(0) contrast(1.04);
+}
+.member-photo::after{
+  content:"";
+  position:absolute;
+  inset:0;
+  background:linear-gradient(to top,rgba(8,7,6,.55),transparent 55%);
+  pointer-events:none;
+}
+.member-body{padding:1.35rem 1.4rem 1.5rem}
+.member-body h3{font-size:1.15rem;margin-bottom:.2rem}
+.member-role{
+  font-size:.66rem;
+  letter-spacing:.18em;
+  text-transform:uppercase;
+  color:var(--gold);
+  font-weight:600;
+  display:block;
+  margin-bottom:.7rem;
+}
+.member-body p{
+  color:var(--muted);
+  font-size:.85rem;
+  font-weight:300;
+  line-height:1.7;
+}
+
+/* ==========================================================
+   DAY STRIP (image row)
+   ========================================================== */
+.day-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  gap:1rem;
+}
+.day{
+  position:relative;
+  border-radius:var(--radius);
+  overflow:hidden;
+  aspect-ratio:4/5;
+  background:linear-gradient(135deg,#2a221b,#3d2e20);
+  border:1px solid var(--line);
+  cursor:default;
+}
+.day img{
+  width:100%;height:100%;
+  object-fit:cover;
+  transition:transform .9s var(--ease);
+}
+.day:hover img{transform:scale(1.07)}
+.day::after{
+  content:"";
+  position:absolute;
+  inset:0;
+  background:linear-gradient(to top,rgba(8,7,6,.85),rgba(8,7,6,.05) 62%);
+}
+.day-meta{
+  position:absolute;
+  left:1.2rem;
+  right:1.2rem;
+  bottom:1.1rem;
+  z-index:2;
+}
+.day-meta b{
+  display:block;
+  font-family:'Playfair Display',serif;
+  font-size:1.05rem;
+  color:var(--cream);
+  margin-bottom:.2rem;
+}
+.day-meta small{
+  font-size:.68rem;
+  letter-spacing:.16em;
+  text-transform:uppercase;
+  color:var(--gold-2);
+}
+
+/* ==========================================================
+   CTA BAND
+   ========================================================== */
+.cta-band{
+  position:relative;
+  padding:clamp(4rem,8vw,6.5rem) 0;
+  overflow:hidden;
+  isolation:isolate;
+  text-align:center;
+}
+.cta-bg{
+  position:absolute;
+  inset:0;
+  z-index:-2;
+  background:linear-gradient(135deg,#2a221b,#3d2e20);
+}
+.cta-bg img{
+  width:100%;height:100%;
+  object-fit:cover;
+  opacity:.35;
+}
+.cta-band::before{
+  content:"";
+  position:absolute;
+  inset:0;
+  z-index:-1;
+  background:
+    radial-gradient(70% 90% at 50% 50%,rgba(216,162,74,.14),transparent 62%),
+    linear-gradient(to bottom,rgba(8,7,6,.92),rgba(8,7,6,.96));
+}
+.cta-band h2{
+  font-size:clamp(2rem,4.6vw,3.1rem);
+  margin-bottom:1rem;
+  letter-spacing:-.02em;
+}
+.cta-band p{
+  color:var(--muted);
+  font-weight:300;
+  font-size:1.02rem;
+  max-width:52ch;
+  margin:0 auto 2rem;
+  line-height:1.75;
+}
+.cta-actions{
+  display:flex;
+  flex-wrap:wrap;
+  gap:.85rem;
+  justify-content:center;
+}
+
+/* ==========================================================
+   FOOTER
+   ========================================================== */
+footer.site{
+  background:#080706;
+  border-top:1px solid var(--line);
+  padding:clamp(3rem,6vw,4.5rem) 0 2rem;
+  position:relative;
+  overflow:hidden;
+}
+footer.site::before{
+  content:"TERRA MARURA";
+  position:absolute;
+  left:50%;
+  bottom:-2.2rem;
+  transform:translateX(-50%);
+  font-family:'Playfair Display',serif;
+  font-size:clamp(4rem,15vw,12rem);
+  font-weight:700;
+  letter-spacing:-.02em;
+  color:rgba(245,239,229,.022);
+  white-space:nowrap;
+  pointer-events:none;
+  line-height:1;
+}
+.foot-grid{
+  display:grid;
+  grid-template-columns:1.5fr 1fr 1fr 1fr;
+  gap:2.5rem;
+  margin-bottom:3rem;
+  position:relative;
+  z-index:2;
+}
+.foot-grid h4{
+  font-size:.7rem;
+  letter-spacing:.2em;
+  text-transform:uppercase;
+  color:var(--gold);
+  margin-bottom:1.15rem;
+  font-family:'Inter',sans-serif;
+  font-weight:600;
+}
+.foot-grid p,
+.foot-grid a{
+  color:var(--muted);
+  font-size:.87rem;
+  font-weight:300;
+  line-height:1.75;
+}
+.foot-grid li{margin-bottom:.6rem}
+.foot-grid a{transition:color .25s}
+.foot-grid a:hover{color:var(--gold-2)}
+
+.foot-bottom{
+  border-top:1px solid var(--line);
+  padding-top:1.7rem;
+  display:flex;
+  justify-content:space-between;
+  flex-wrap:wrap;
+  gap:1rem;
+  font-size:.76rem;
+  color:#8d8377;
+  position:relative;
+  z-index:2;
+}
+
+/* ==========================================================
+   FLOATING ACTIONS
+   ========================================================== */
+.fab-stack{
+  position:fixed;
+  right:clamp(16px,2.5vw,26px);
+  bottom:clamp(16px,2.5vw,26px);
+  z-index:90;
+  display:flex;
+  flex-direction:column;
+  gap:.7rem;
+  align-items:center;
+}
+.fab{
+  width:52px;height:52px;
+  border-radius:50%;
+  display:grid;
+  place-items:center;
+  border:1px solid rgba(245,239,229,.14);
+  background:rgba(18,15,12,.92);
+  color:var(--cream);
+  backdrop-filter:blur(14px);
+  box-shadow:0 12px 32px -10px rgba(0,0,0,.8);
+  transition:transform .3s var(--ease),background .3s var(--ease),
+             border-color .3s var(--ease),opacity .3s var(--ease);
+  cursor:pointer;
+}
+.fab:hover{transform:translateY(-3px) scale(1.04)}
+.fab svg{width:22px;height:22px}
+
+.fab-wa{
+  background:linear-gradient(145deg,#3ecf6a,#1f9e4b);
+  border-color:transparent;
+  color:#04220e;
+  box-shadow:0 12px 32px -8px rgba(62,207,106,.7);
+}
+.fab-wa:hover{box-shadow:0 16px 40px -8px rgba(62,207,106,.95)}
+
+.fab-top{
+  opacity:0;
+  pointer-events:none;
+  transform:translateY(10px);
+}
+.fab-top.show{opacity:1;pointer-events:auto;transform:none}
+
+/* ==========================================================
+   REVEAL / STAGGER
+   ========================================================== */
+.reveal{
+  opacity:0;
+  transform:translateY(30px);
+  transition:opacity .85s var(--ease),transform .85s var(--ease);
+}
+.reveal.in{opacity:1;transform:none}
+
+.stagger > *{
+  opacity:0;
+  transform:translateY(26px);
+  transition:opacity .75s var(--ease),transform .75s var(--ease);
+  transition-delay:calc(var(--i,0) * 46ms);
+}
+.stagger.in > *{opacity:1;transform:none}
+
+/* ==========================================================
+   RESPONSIVE
+   ========================================================== */
+@media(max-width:1080px){
+  .story-grid{grid-template-columns:1fr;gap:3rem}
+  .story-media{max-width:560px}
+  .foot-grid{grid-template-columns:1fr 1fr;gap:2rem}
+}
+
+@media(max-width:900px){
+  .nav-links{
+    position:fixed;
+    inset:0 0 0 auto;
+    height:100dvh;
+    width:min(82vw,340px);
+    background:rgba(9,8,7,.98);
+    backdrop-filter:blur(22px);
+    flex-direction:column;
+    justify-content:center;
+    gap:.35rem;
+    transform:translateX(100%);
+    transition:transform .45s var(--ease);
+    border-left:1px solid var(--line);
+    padding:2rem 1.8rem;
+    z-index:130;
+  }
+  .nav-links.open{transform:none}
+  .nav-links a{
+    font-size:1.02rem;
+    padding:.85rem 1.1rem;
+    width:100%;
+    border-radius:12px;
+  }
+  .nav-links a::after{display:none}
+  .nav-links a:hover,
+  .nav-links a.active{background:rgba(216,162,74,.1)}
+  .burger{display:block;z-index:140}
+  .nav-cta{display:none}
+
+  .about-hero{min-height:80svh;padding:10rem 0 4rem}
+}
+
+@media(max-width:640px){
+  .story-media{
+    grid-template-columns:1fr 1fr;
+    grid-auto-rows:130px;
+  }
+  .story-float{left:0;bottom:-14px;padding:.7rem 1rem}
+  .story-float b{font-size:1.15rem}
+  .hero-actions{flex-direction:column;align-items:stretch}
+  .hero-actions .btn{width:100%}
+  .cta-actions{flex-direction:column;align-items:stretch}
+  .cta-actions .btn{width:100%}
+  .foot-grid{grid-template-columns:1fr}
+  .timeline{padding-left:1.6rem}
+  .tl-item::before{left:-1.6rem}
+}
+
+@media(max-width:420px){
+  .pull-quote{padding:1.1rem 1.2rem}
+  .pull-quote p{font-size:1.05rem}
+}
+
+/* ==========================================================
+   REDUCED MOTION
+   ========================================================== */
+@media(prefers-reduced-motion:reduce){
+  *,
+  *::before,
+  *::after{
+    animation-duration:.001ms !important;
+    animation-iteration-count:1 !important;
+    transition-duration:.001ms !important;
+    scroll-behavior:auto !important;
+  }
+  .reveal,.stagger > *{opacity:1 !important;transform:none !important}
+}
+</style>
+</head>
+
+<body id="top">
+
+<!-- ============ SCROLL PROGRESS ============ -->
+<div class="progress" id="progress"></div>
+
+<!-- ============ NAV ============ -->
+<header class="nav" id="nav">
+  <div class="container nav-inner">
+
+    <a href="index.html" class="brand" aria-label="Terra Marura — home">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round">
+          <circle cx="12" cy="12" r="4.2" fill="currentColor" stroke="none"/>
+          <path d="M12 2.4v2.2M12 19.4v2.2M2.4 12h2.2M19.4 12h2.2M5.2 5.2l1.6 1.6M17.2 17.2l1.6 1.6M18.8 5.2l-1.6 1.6M6.8 17.2l-1.6 1.6"/>
+        </svg>
+      </span>
+      <span>Terra Marura<small>Hotel · Bar · Grill</small></span>
+    </a>
+
+    <nav class="nav-links" id="navLinks" aria-label="Main navigation">
+      <a href="about.html" class="active" aria-current="page">About</a>
+      <a href="index.html#dining">Dining</a>
+      <a href="index.html#services">Services</a>
+      <a href="index.html#gallery">Gallery</a>
+      <a href="index.html#packages">Packages</a>
+      <a href="index.html#reviews">Reviews</a>
+      <a href="index.html#contact">Contact</a>
+    </nav>
+
+    <div class="nav-right">
+      <a href="index.html#contact" class="btn btn-gold nav-cta">Book a Table</a>
+      <button class="burger" id="burger" aria-label="Toggle menu" aria-expanded="false" aria-controls="navLinks">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+
+  </div>
+</header>
+
+<!-- ============ ABOUT HERO ============ -->
+<section class="about-hero" aria-labelledby="aboutTitle">
+  <div class="about-hero-bg">
+    <img data-img="heroAbout" alt="" fetchpriority="high" decoding="async">
+  </div>
+
+  <div class="container">
+    <div class="hero-copy">
+
+      <nav class="crumbs" aria-label="Breadcrumb">
+        <a href="index.html">Home</a>
+        <i aria-hidden="true"></i>
+        <span>About</span>
+      </nav>
+
+      <span class="eyebrow">Since the first grill</span>
+
+      <h1 id="aboutTitle">The story behind <em>the grill</em>.</h1>
+
+      <p>
+        Terra Marura was never meant to be just another stop on Iten Road.
+        It was built around a simple idea — that a good meal, a cold drink and
+        a wide-open sunset can make anyone feel at home.
+      </p>
+
+      <div class="hero-actions">
+        <a href="index.html#contact" class="btn btn-gold">
+          Reserve a Table
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+        <a href="#story" class="btn btn-ghost">Read Our Story</a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============ STORY ============ -->
+<section id="story">
+  <div class="container story-grid">
+
+    <div class="story-copy reveal">
+      <span class="eyebrow">How it started</span>
+      <h2>A grill, a garden, and a reason to stay.</h2>
+
+      <p>
+        It started with a grill and a patch of open ground along Iten Road — far enough
+        from the city to feel like an escape, close enough to reach before the hunger
+        kicks in. What grew from there was never planned in a boardroom. It grew the
+        way good things usually do: one satisfied guest at a time.
+      </p>
+
+      <p>
+        Today, <strong>Terra Marura</strong> is a hotel, a bar, a grill and a gathering place —
+        all in one. The nyama choma still comes off the same open flame. The garden
+        still fills up on Friday nights when the band starts. And the team still greets
+        every guest like they've been coming for years.
+      </p>
+
+      <div class="pull-quote">
+        <p>"We don't measure a good night by how full the tables are. We measure it by whether people stay for one more drink."</p>
+        <cite>The Terra Marura team</cite>
+      </div>
+
+      <p>
+        We've added rooms, a car wash, a kids' zone and a full events calendar along
+        the way. But the heart of the place hasn't moved. It's still the grill, the
+        people around it, and the sun going down behind the hills.
+      </p>
+    </div>
+
+    <div class="story-media reveal">
+      <figure class="m m1">
+        <img data-img="story1" alt="Outdoor garden dining at Terra Marura" loading="lazy" decoding="async">
+      </figure>
+      <figure class="m">
+        <img data-img="story2" alt="Sunset over the hills near Eldoret" loading="lazy" decoding="async">
+      </figure>
+      <figure class="m">
+        <img data-img="story3" alt="Restaurant seating at Terra Marura" loading="lazy" decoding="async">
+      </figure>
+
+      <div class="story-float">
+        <b>7 km</b>
+        <small>From Eldoret<br>City Centre</small>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="container">
+    <div class="stats-strip stagger">
+      <div class="stat"><b>12+</b><small>Comfortable Spaces</small></div>
+      <div class="stat"><b>17</b><small>Services Under One Roof</small></div>
+      <div class="stat"><b>4.8</b><small>Guest Rating</small></div>
+      <div class="stat"><b>7</b><small>Nights of Entertainment</small></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ VALUES ============ -->
+<section id="values" class="alt">
+  <div class="container">
+
+    <div class="section-head reveal">
+      <span class="eyebrow">What we stand for</span>
+      <h2>Four things we refuse to compromise on.</h2>
+      <p>
+        Everything else can change — the menu, the music, the paint on the walls.
+        These four don't.
+      </p>
+    </div>
+
+    <div class="values-grid stagger">
+
+      <article class="value">
+        <span class="value-num">01</span>
+        <div class="value-ico" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1.1L12 21.2l7.8-7.7 1-1.1a5.5 5.5 0 0 0 0-7.8z"/></svg>
+        </div>
+        <h3>Hospitality first</h3>
+        <p>
+          Warm, unhurried service. No rushing the table, no upselling, no attitude.
+          You come in as a guest and leave as a regular.
+        </p>
+      </article>
+
+      <article class="value">
+        <span class="value-num">02</span>
+        <div class="value-ico" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.4-.5-2-1-2.5-1.1-1.1-1.5-2-1.5-3.5a5.5 5.5 0 0 1 11 0c0 1.5-.4 2.4-1.5 3.5-.5.5-1 1.1-1 2.5a2.5 2.5 0 0 0 2.5 2.5"/><path d="M8.5 14.5V17a2 2 0 0 0 2 2h3a2 2 0 0 0 2-2v-2.5"/></svg>
+        </div>
+        <h3>Flavour over fuss</h3>
+        <p>
+          Real charcoal, real seasoning, real portions. We don't hide behind plating —
+          the food speaks first, and it speaks loudly.
+        </p>
+      </article>
+
+      <article class="value">
+        <span class="value-num">03</span>
+        <div class="value-ico" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.9"/><path d="M16 3.1a4 4 0 0 1 0 7.8"/></svg>
+        </div>
+        <h3>Everyone's table</h3>
+        <p>
+          Families, couples, corporate teams, kids on the rides — everyone gets a
+          seat and nobody gets left out of the fun.
+        </p>
+      </article>
+
+      <article class="value">
+        <span class="value-num">04</span>
+        <div class="value-ico" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v4M12 18v4M4.9 4.9l2.8 2.8M16.3 16.3l2.8 2.8M2 12h4M18 12h4M4.9 19.1l2.8-2.8M16.3 7.7l2.8-2.8"/></svg>
+        </div>
+        <h3>Rooted in Eldoret</h3>
+        <p>
+          Local staff, local suppliers, local music. We're not a chain passing
+          through — this is home, and it shows.
+        </p>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============ TIMELINE ============ -->
+<section id="journey">
+  <div class="container">
+
+    <div class="section-head reveal">
+      <span class="eyebrow">The journey</span>
+      <h2>How Terra Marura grew up.</h2>
+      <p>
+        No shortcuts, no grand launches — just a steady climb from a single grill
+        to a full destination on Iten Road.
+      </p>
+    </div>
+
+    <div class="timeline">
+
+      <div class="tl-item reveal">
+        <span class="tl-year">The beginning</span>
+        <h3>One grill, one garden</h3>
+        <p>
+          Terra Marura opens its gates with a charcoal grill, a handful of garden
+          tables and a promise: the meat would be fresh, the drinks cold, and the
+          welcome genuine.
+        </p>
+      </div>
+
+      <div class="tl-item reveal">
+        <span class="tl-year">The Friday nights</span>
+        <h3>The band takes the stage</h3>
+        <p>
+          Live music becomes a weekly ritual. What started as a small acoustic set
+          turns into a full band, a packed garden and a dance floor that nobody
+          wants to leave.
+        </p>
+      </div>
+
+      <div class="tl-item reveal">
+        <span class="tl-year">The expansion</span>
+        <h3>Rooms, bar, and a proper kitchen</h3>
+        <p>
+          The hotel side takes shape, the bar gets a serious stock, and the kitchen
+          grows to serve everything from pizza to full grill platters — all under
+          one roof.
+        </p>
+      </div>
+
+      <div class="tl-item reveal">
+        <span class="tl-year">The family chapter</span>
+        <h3>Kids' zone &amp; Country Sundays</h3>
+        <p>
+          We add the kids' entertainment — horse riding, car racing, bike riding —
+          and Sunday afternoons become a family tradition with music, food and a
+          relaxed country vibe.
+        </p>
+      </div>
+
+      <div class="tl-item reveal">
+        <span class="tl-year">Today</span>
+        <h3>Seventeen services, one destination</h3>
+        <p>
+          Weddings, corporate retreats, car wash, photobooths, team building —
+          Terra Marura is now a full events destination, while the grill and the
+          sunset remain exactly where they've always been.
+        </p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============ TEAM ============ -->
+<section id="team" class="alt">
+  <div class="container">
+
+    <div class="section-head reveal">
+      <span class="eyebrow">The people</span>
+      <h2>The team that makes it feel like home.</h2>
+      <p>
+        Behind every platter, every cold drink and every smooth evening is a
+        team that genuinely enjoys what they do.
+      </p>
+    </div>
+
+    <div class="team-grid stagger">
+
+      <article class="member">
+        <div class="member-photo">
+          <img data-img="team1" alt="Hospitality manager at Terra Marura" loading="lazy" decoding="async">
+        </div>
+        <div class="member-body">
+          <h3>Daniel Kiprop</h3>
+          <span class="member-role">Hospitality Manager</span>
+          <p>Keeps the whole operation moving — from the first welcome to the last call at the bar.</p>
+        </div>
+      </article>
+
+      <article class="member">
+        <div class="member-photo">
+          <img data-img="team2" alt="Head chef at Terra Marura" loading="lazy" decoding="async">
+        </div>
+        <div class="member-body">
+          <h3>Grace Wanjiru</h3>
+          <span class="member-role">Head Chef</span>
+          <p>Runs the grill with a steady hand and an uncompromising eye for how meat should taste.</p>
+        </div>
+      </article>
+
+      <article class="member">
+        <div class="member-photo">
+          <img data-img="team3" alt="Events coordinator at Terra Marura" loading="lazy" decoding="async">
+        </div>
+        <div class="member-body">
+          <h3>Samuel Ochieng</h3>
+          <span class="member-role">Events Coordinator</span>
+          <p>Turns weddings, birthdays and corporate days into evenings people actually remember.</p>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============ A DAY HERE ============ -->
+<section id="aday">
+  <div class="container">
+
+    <div class="section-head reveal">
+      <span class="eyebrow">A day here</span>
+      <h2>What a typical visit looks like.</h2>
+      <p>
+        From the first bite to the last song — this is Terra Marura in four frames.
+      </p>
+    </div>
+
+    <div class="day-grid stagger">
+
+      <figure class="day">
+        <img data-img="day1" alt="Nyama choma on the grill" loading="lazy" decoding="async">
+        <figcaption class="day-meta">
+          <b>The grill fires up</b>
+          <small>Lunch · Any day</small>
+        </figcaption>
+      </figure>
+
+      <figure class="day">
+        <img data-img="day2" alt="Cold drinks at the bar" loading="lazy" decoding="async">
+        <figcaption class="day-meta">
+          <b>Cold drinks, slow afternoon</b>
+          <small>Bar · All day</small>
+        </figcaption>
+      </figure>
+
+      <figure class="day">
+        <img data-img="day3" alt="Live band on Friday night" loading="lazy" decoding="async">
+        <figcaption class="day-meta">
+          <b>The band takes over</b>
+          <small>Friday · Evening</small>
+        </figcaption>
+      </figure>
+
+      <figure class="day">
+        <img data-img="day4" alt="Sunset over the garden" loading="lazy" decoding="async">
+        <figcaption class="day-meta">
+          <b>Sunset from the garden</b>
+          <small>Every evening</small>
+        </figcaption>
+      </figure>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============ CTA BAND ============ -->
+<section class="cta-band">
+  <div class="cta-bg">
+    <img data-img="ctaBg" alt="" loading="lazy" decoding="async">
+  </div>
+
+  <div class="container">
+    <span class="eyebrow" style="justify-content:center">Come see for yourself</span>
+    <h2>The story continues at the table.</h2>
+    <p>
+      Words only go so far. Book a table, order the grill platter, and let the
+      evening do the rest.
+    </p>
+    <div class="cta-actions">
+      <a href="index.html#contact" class="btn btn-gold">
+        Reserve a Table
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+      </a>
+      <a href="index.html#services" class="btn btn-ghost">Explore Services</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site">
+  <div class="container">
+
+    <div class="foot-grid">
+
+      <div>
+        <a href="index.html" class="brand" style="margin-bottom:1.2rem">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round">
+              <circle cx="12" cy="12" r="4.2" fill="currentColor" stroke="none"/>
+              <path d="M12 2.4v2.2M12 19.4v2.2M2.4 12h2.2M19.4 12h2.2M5.2 5.2l1.6 1.6M17.2 17.2l1.6 1.6M18.8 5.2l-1.6 1.6M6.8 17.2l-1.6 1.6"/>
+            </svg>
+          </span>
+          <span>Terra Marura<small>Hotel · Bar · Grill</small></span>
+        </a>
+        <p>
+          Comfortable stays, legendary nyama choma and sunsets that stay with you.
+          Iten Road, Eldoret — 7 km from the city centre.
+        </p>
+      </div>
+
+      <div>
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="index.html#dining">Dining</a></li>
+          <li><a href="index.html#gallery">Gallery</a></li>
+          <li><a href="index.html#packages">Packages</a></li>
+          <li><a href="index.html#reviews">Reviews</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Services</h4>
+        <ul>
+          <li><a href="index.html#services">Restaurant &amp; Bar</a></li>
+          <li><a href="index.html#services">Events &amp; Parties</a></li>
+          <li><a href="index.html#services">Weddings &amp; Catering</a></li>
+          <li><a href="index.html#carwash">Car Wash</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="tel:+254115421325">0115 421 325</a></li>
+          <li>Iten Road, Eldoret</li>
+          <li>Open Daily · 8:00 AM – Late</li>
+          <li><a href="https://wa.me/254115421325" target="_blank" rel="noopener">WhatsApp Us</a></li>
+        </ul>
+      </div>
+
+    </div>
+
+    <div class="foot-bottom">
+      <span>© <span id="year"></span> Terra Marura. All rights reserved.</span>
+      <span>Hotel · Bar · Grill · Events · Car Wash</span>
+    </div>
+
+  </div>
+</footer>
+
+<!-- ============ FLOATING ACTIONS ============ -->
+<div class="fab-stack">
+  <button class="fab fab-top" id="backTop" aria-label="Back to top">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M6 11l6-6 6 6"/></svg>
+  </button>
+  <a class="fab fab-wa" href="https://wa.me/254115421325?text=Hi%20Terra%20Marura%2C%20I%27d%20like%20to%20make%20a%20booking." target="_blank" rel="noopener" aria-label="Chat with us on WhatsApp">
+    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.2-1.7-.9-2-1-.3-.1-.5-.2-.7.2-.2.3-.7.9-.9 1.1-.2.2-.3.2-.6.1-.3-.2-1.2-.5-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.5-.6c.1-.2.2-.3.3-.5 0-.2 0-.4 0-.6 0-.2-.7-1.6-.9-2.2-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1.1 1-1.1 2.5s1.1 2.9 1.2 3.1c.2.2 2.1 3.2 5.1 4.4.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.7-.7 1.9-1.4.2-.7.2-1.2.2-1.4-.1-.1-.3-.2-.6-.3z"/><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2zm0 18.2c-1.6 0-3.1-.4-4.4-1.2l-.3-.2-3.1.8.8-3-.2-.3A8.2 8.2 0 1 1 12 20.2z"/></svg>
+  </a>
+</div>
+
+<script>
+/* ============================================================
+   📸 IMAGE LINKS — CHANGE YOUR PHOTOS HERE
+   ------------------------------------------------------------
+   Every image on this page is listed below.
+   To swap a photo, simply replace the URL next to its label.
+   The label tells you exactly where that image appears.
+   ============================================================ */
+const IMAGES = {
+
+  /* ---------- HERO ---------- */
+  heroAbout: "https://i.pinimg.com/736x/86/73/74/8673740c022133b5310eb406b21565c5.jpg",
+
+  /* ---------- STORY (3 photos) ---------- */
+  story1: "https://i.pinimg.com/736x/23/80/5d/23805de4130334cafeb189033755cd79.jpg",  // tall photo
+  story2: "https://i.pinimg.com/736x/7d/cf/be/7dcfbe4c36c28510fe53ab2f154b743e.jpg",  // small photo top
+  story3: "https://i.pinimg.com/736x/8f/51/d6/8f51d605ef2a3bb3ba6b810f2911fbcb.jpg",  // small photo bottom
+
+  /* ---------- TEAM (3 portraits) ---------- */
+  team1: "https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=700&q=80",
+  team2: "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=700&q=80",
+  team3: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=700&q=80",
+
+  /* ---------- A DAY HERE (4 photos) ---------- */
+  day1: "https://i.pinimg.com/736x/8f/0b/78/8f0b78cf202a0c9d05899fe5a1134c50.jpg",  // grill
+  day2: "https://i.pinimg.com/736x/d1/07/95/d10795da0a6bd46d4050fe0fdda96eea.jpg",  // bar
+  day3: "https://i.pinimg.com/736x/de/0b/03/de0b036dfea10585bcc5f5b2412f9bd5.jpg",  // live band
+  day4: "https://i.pinimg.com/736x/7d/cf/be/7dcfbe4c36c28510fe53ab2f154b743e.jpg",  // sunset
+
+  /* ---------- CTA BACKGROUND ---------- */
+  ctaBg: "https://i.pinimg.com/1200x/cc/70/45/cc7045067661caa0464c4898556a4908.jpg"
+};
+
+/* ============================================================
+   Below this line: nothing to edit. This just applies the links.
+   ============================================================ */
+
+/* ---------- Apply image links ---------- */
+document.querySelectorAll('img[data-img]').forEach(img => {
+  const key = img.getAttribute('data-img');
+  if (IMAGES[key]) img.src = IMAGES[key];
+});
+
+/* ---------- Graceful image fallback ---------- */
+document.querySelectorAll('img').forEach(img => {
+  img.addEventListener('error', () => { img.style.opacity = '0'; });
+});
+
+/* ---------- Year ---------- */
+document.getElementById('year').textContent = new Date().getFullYear();
+
+/* ---------- Sticky nav + scroll progress + back-to-top ---------- */
+const nav = document.getElementById('nav');
+const progress = document.getElementById('progress');
+const backTop = document.getElementById('backTop');
+
+function onScroll(){
+  const y = window.scrollY;
+
+  nav.classList.toggle('scrolled', y > 40);
+
+  const docH = document.documentElement.scrollHeight - window.innerHeight;
+  progress.style.width = docH > 0 ? Math.min(100, (y / docH) * 100) + '%' : '0%';
+
+  backTop.classList.toggle('show', y > 700);
+}
+onScroll();
+window.addEventListener('scroll', onScroll, {passive:true});
+
+backTop.addEventListener('click', () => {
+  window.scrollTo({top:0, behavior:'smooth'});
+});
+
+/* ---------- Mobile menu ---------- */
+const burger = document.getElementById('burger');
+const navLinks = document.getElementById('navLinks');
+
+function closeMenu(){
+  burger.classList.remove('open');
+  navLinks.classList.remove('open');
+  burger.setAttribute('aria-expanded','false');
+  document.body.style.overflow = '';
+}
+function openMenu(){
+  burger.classList.add('open');
+  navLinks.classList.add('open');
+  burger.setAttribute('aria-expanded','true');
+  document.body.style.overflow = 'hidden';
+}
+
+burger.addEventListener('click', () => {
+  if (navLinks.classList.contains('open')) closeMenu();
+  else openMenu();
+});
+
+navLinks.querySelectorAll('a').forEach(a => {
+  a.addEventListener('click', closeMenu);
+});
+
+document.addEventListener('keydown', e => {
+  if (e.key === 'Escape' && navLinks.classList.contains('open')) closeMenu();
+});
+
+/* ---------- Reveal + stagger on scroll ---------- */
+const io = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add('in');
+      io.unobserve(entry.target);
+    }
+  });
+}, {threshold:.08, rootMargin:'0px 0px -7% 0px'});
+
+document.querySelectorAll('.reveal, .stagger').forEach(el => io.observe(el));
+
+/* Stagger child delays */
+document.querySelectorAll('.stagger').forEach(parent => {
+  [...parent.children].forEach((child, i) => {
+    child.style.setProperty('--i', Math.min(i, 9));
+  });
+});
+
+/* ---------- Smooth anchor scroll ---------- */
+document.querySelectorAll('a[href^="#"]').forEach(a => {
+  a.addEventListener('click', e => {
+    const id = a.getAttribute('href');
+    if (id === '#' || id.length < 2) return;
+    const target = document.querySelector(id);
+    if (!target) return;
+    e.preventDefault();
+    const top = target.getBoundingClientRect().top + window.scrollY - 90;
+    window.scrollTo({top, behavior:'smooth'});
+  });
+});
+</script>
+
+<!-- ============ STRUCTURED DATA (SEO) ============ -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "AboutPage",
+  "name": "About Terra Marura",
+  "description": "The story behind Terra Marura — a hotel, bar and grill on Iten Road, Eldoret.",
+  "mainEntity": {
+    "@type": "Restaurant",
+    "name": "Terra Marura",
+    "servesCuisine": ["Kenyan", "Grill", "Pizza"],
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Iten Road",
+      "addressLocality": "Eldoret",
+      "addressCountry": "KE"
+    },
+    "telephone": "+254115421325",
+    "openingHours": "Mo-Su 08:00-23:59",
+    "priceRange": "$$"
+  }
+}
+</script>
+
+</body>
+</html>
